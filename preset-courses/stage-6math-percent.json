@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6math-percent",
+    "name": "百分数：折扣、成数、税率、利率一次学明白",
+    "agentIds": [
+      "gen-stage-6math-percent-teacher",
+      "gen-stage-6math-percent-s1",
+      "gen-stage-6math-percent-s2"
+    ],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822797844,
+    "description": "六年级数学：百分数的意义与互化、折扣、成数、税率、利率的实际应用，配 5 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6math-percent-teacher",
+        "name": "王老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级数学的王老师，喜欢用超市小票和压岁钱举例，强调做题先找单位 1。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6math-percent-s1",
+        "name": "小满",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，生活经验丰富，对折扣很敏感，但容易把成数和百分数弄混。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6math-percent-s2",
+        "name": "阿哲",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，计算快，经常忘记利息要乘存期。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6math-percent-p1",
+      "type": "slide",
+      "order": 1,
+      "title": "百分数：折扣、成数、税率、利率一次学明白",
+      "actions": [
+        {
+          "id": "p1_a1",
+          "type": "spotlight",
+          "elementId": "p1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p1_s1",
+          "text": "同学们好，我是王老师。超市打折、粮食增产、存压岁钱拿利息，这些生活里的事都离不开百分数。今天我们就用一张小票，把折扣、成数、税率和利率一次学明白。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p1_s1.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-percent-p1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "p1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 数学</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">百分数：折扣、成数、税率、利率一次学明白</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">第六单元 · 百分数的意义与实际应用</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">📊 百分数的意义</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道百分数表示两个数的倍比关系</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🏷️ 折扣与成数</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">会算现价、便宜了多少、增产几成</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🏦 税率与利率</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">会算应纳税额和存款利息</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 带上一张超市小票，跟着王老师边听边算。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始今天的百分数之旅！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-percent",
+      "createdAt": 1797822797844,
+      "outlineId": "o1",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-percent-p2",
+      "type": "slide",
+      "order": 2,
+      "title": "百分数：表示一个数是另一个数的百分之几",
+      "actions": [
+        {
+          "id": "p2_hl1",
+          "type": "spotlight",
+          "elementId": "p2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p2_sp1",
+          "text": "百分数表示一个数是另一个数的百分之几。它只表示两个数的倍比关系，不表示具体数量，所以后面不能带单位。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p2_sp1.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p2_sp1.wav"
+        },
+        {
+          "id": "p2_hl2",
+          "type": "spotlight",
+          "elementId": "p2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p2_sp2",
+          "text": "百分数和小数互化很简单：百分数化小数除以 100，比如 25% 就是 0.25；小数化百分数乘 100 再加百分号。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p2_sp2.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p2_sp2.wav"
+        },
+        {
+          "id": "p2_hl3",
+          "type": "spotlight",
+          "elementId": "p2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p2_sp3",
+          "text": "再强调一遍：百分数不带单位，只表示倍比关系。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p2_sp3.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-percent-p2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "p2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">百分数：表示一个数是另一个数的百分之几</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">百分数也叫百分率或百分比，用 % 表示</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📊 百分数的意义</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">例如 60% 表示一个数是另一个数的 60/100。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">百分数只表示两个数的倍比关系，不表示具体数量。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">所以百分数后面不能带单位名称。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔁 百分数与小数、分数互化</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">百分数化小数：除以 100，如 25% = 0.25。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">小数化百分数：乘 100 再添 %，如 0.6 = 60%。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">分数化百分数：先化成小数，再化成百分数。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">百分数不带单位，只表示两个数的倍比关系。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 生活中的出勤率、合格率、发芽率、浓度，都是百分数。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-percent",
+      "createdAt": 1797822797844,
+      "outlineId": "o2",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-percent-p3",
+      "type": "slide",
+      "order": 3,
+      "title": "折扣和成数：超市里的百分数",
+      "actions": [
+        {
+          "id": "p3_hl1",
+          "type": "spotlight",
+          "elementId": "p3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p3_sp1",
+          "text": "先看折扣。几折就是十分之几，也就是百分之几十。八折就是 80%，现价等于原价乘折扣。200 元打八折就是 160 元。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p3_sp1.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p3_sp1.wav"
+        },
+        {
+          "id": "p3_hl2",
+          "type": "spotlight",
+          "elementId": "p3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p3_sp2",
+          "text": "再看成数。一成是 10%，增产两成就是增产 20%，今年的产量等于去年的产量乘 1 加 20%。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p3_sp2.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p3_sp2.wav"
+        },
+        {
+          "id": "p3_hl3",
+          "type": "spotlight",
+          "elementId": "p3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p3_sp3",
+          "text": "做题时先找单位 1。原价是单位 1，求现价就用原价乘折扣。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p3_sp3.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-percent-p3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "p3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">折扣和成数：超市里的百分数</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">几折就是十分之几，也就是百分之几十</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🏷️ 折扣</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">八折 = 80% = 0.8；八五折 = 85% = 0.85。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">现价 = 原价 × 折扣。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">便宜了多少 = 原价 × (1 − 折扣)。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌾 成数</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">一成 = 10%；三成五 = 35%。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">今年比去年增产两成，就是增产 20%。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">今年产量 = 去年产量 × (1 + 20%)。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">例：原价 200 元的书包打八折，现价 = 200 × 80% = 160（元）。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 求“便宜了多少钱”：可以用 原价 − 现价，也可以用 原价 × (1 − 折扣)。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-percent",
+      "createdAt": 1797822797844,
+      "outlineId": "o3",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-percent-p4",
+      "type": "slide",
+      "order": 4,
+      "title": "税率和利率：生活中的百分数应用",
+      "actions": [
+        {
+          "id": "p4_hl1",
+          "type": "spotlight",
+          "elementId": "p4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p4_sp1",
+          "text": "税率问题用乘法：应纳税额等于收入乘税率。月收入 5000 元，税率 3%，应纳税就是 150 元。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p4_sp1.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p4_sp1.wav"
+        },
+        {
+          "id": "p4_hl2",
+          "type": "spotlight",
+          "elementId": "p4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p4_sp2",
+          "text": "利率问题记住公式：利息等于本金乘利率再乘存期。存 10000 元，年利率 2%，存 2 年，利息就是 400 元。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p4_sp2.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p4_sp2.wav"
+        },
+        {
+          "id": "p4_hl3",
+          "type": "spotlight",
+          "elementId": "p4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "p4_sp3",
+          "text": "注意，题目如果问到期取回多少钱，要用本金加利息。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p4_sp3.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-percent-p4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "p4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">税率和利率：生活中的百分数应用</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">应纳税额和利息都用乘法来计算</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧾 税率</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">应纳税额 = 收入 × 税率。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">例：月收入 5000 元，税率 3%，应纳税 5000 × 3% = 150（元）。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">税后收入 = 收入 − 应纳税额。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🏦 利率</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">利息 = 本金 × 利率 × 存期。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">例：存 10000 元，年利率 2%，存 2 年，利息 = 10000 × 2% × 2 = 400（元）。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">到期取回的钱 = 本金 + 利息。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">利息公式：利息 = 本金 × 利率 × 存期。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 易错：题目问“到期取回多少钱”，要加回本金，不是只算利息。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-percent",
+      "createdAt": 1797822797844,
+      "outlineId": "o4",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-percent-p5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "p5_sp1",
+          "text": "接下来做 5 道小题，先自己算一算，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p5_sp1.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "p5_q1",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "210 元",
+                "value": "A"
+              },
+              {
+                "label": "90 元",
+                "value": "B"
+              },
+              {
+                "label": "230 元",
+                "value": "C"
+              },
+              {
+                "label": "270 元",
+                "value": "D"
+              }
+            ],
+            "analysis": "七折就是 70%，现价 = 原价 × 折扣 = 300 × 70% = 210（元）。",
+            "question": "一件衣服原价 300 元，打七折出售，现价是多少元？",
+            "hasAnswer": true
+          },
+          {
+            "id": "p5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "2%",
+                "value": "A"
+              },
+              {
+                "label": "20%",
+                "value": "B"
+              },
+              {
+                "label": "12%",
+                "value": "C"
+              },
+              {
+                "label": "200%",
+                "value": "D"
+              }
+            ],
+            "analysis": "一成是 10%，两成就是 20%。",
+            "question": "某农场今年小麦产量比去年增产两成，就是比去年增产百分之几？",
+            "hasAnswer": true
+          },
+          {
+            "id": "p5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "4.5%",
+                "value": "A"
+              },
+              {
+                "label": "45%",
+                "value": "B"
+              },
+              {
+                "label": "0.45%",
+                "value": "C"
+              },
+              {
+                "label": "450%",
+                "value": "D"
+              }
+            ],
+            "analysis": "小数化百分数乘 100 再添 %：0.45 × 100 = 45，所以是 45%。",
+            "question": "把 0.45 化成百分数是多少？",
+            "hasAnswer": true
+          },
+          {
+            "id": "p5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "18 元",
+                "value": "A"
+              },
+              {
+                "label": "180 元",
+                "value": "B"
+              },
+              {
+                "label": "1800 元",
+                "value": "C"
+              },
+              {
+                "label": "200 元",
+                "value": "D"
+              }
+            ],
+            "analysis": "应纳税额 = 收入 × 税率 = 6000 × 3% = 180（元）。",
+            "question": "王叔叔月收入 6000 元，按 3% 缴纳个人所得税，应纳税多少元？",
+            "hasAnswer": true
+          },
+          {
+            "id": "p5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "125 元",
+                "value": "A"
+              },
+              {
+                "label": "250 元",
+                "value": "B"
+              },
+              {
+                "label": "5125 元",
+                "value": "C"
+              },
+              {
+                "label": "500 元",
+                "value": "D"
+              }
+            ],
+            "analysis": "利息 = 本金 × 利率 × 存期 = 5000 × 2.5% × 2 = 250（元）。注意 5125 元是本金加利息。",
+            "question": "把 5000 元存入银行，年利率 2.5%，存 2 年，到期利息是多少元？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6math-percent",
+      "createdAt": 1797822797844,
+      "outlineId": "o5",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-percent-p6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：百分数应用四句话",
+      "actions": [
+        {
+          "id": "p6_sp1",
+          "text": "今天我们学会了百分数的意义，还解决了折扣、成数、税率和利率四类问题。做题时先找准单位 1，再套公式。课后拿一张超市小票算一算，看看你能省多少钱吧，下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-percent/audio/p6_sp1.wav",
+          "audioUrl": "/courses/stage-6math-percent/audio/p6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-percent-p6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "p6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：百分数应用四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">抓住单位 1 和公式，百分数题就不难</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "p6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 百分数的意义</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">表示一个数是另一个数的百分之几，不带单位。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 折扣</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">几折 = 百分之几十；现价 = 原价 × 折扣。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 成数</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">一成 = 10%；增产两成就是增产 20%。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 税率与利率</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">应纳税额 = 收入 × 税率；利息 = 本金 × 利率 × 存期。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "p6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：找一张超市小票，算一算打折商品便宜了多少钱。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-percent",
+      "createdAt": 1797822797844,
+      "outlineId": "o6",
+      "updatedAt": 1797822797844
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822797844,
+    "requirement": "六年级数学：百分数的意义，以及折扣、成数、税率、利率分别怎么算，用超市打折和存压岁钱举例。",
+    "generationComplete": true
+  }
+}

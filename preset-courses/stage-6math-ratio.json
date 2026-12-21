@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6math-ratio",
+    "name": "比和比例：从调配果汁到地图比例尺",
+    "agentIds": [
+      "gen-stage-6math-ratio-teacher",
+      "gen-stage-6math-ratio-s1",
+      "gen-stage-6math-ratio-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级数学：比的意义与化简、比和比例的区别与联系、比例的基本性质、按比分配与比例尺，配 5 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6math-ratio-teacher",
+        "name": "王老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级数学的王老师，爱用调果汁和看地图举例，讲题时总提醒学生先找单位 1 和总份数。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6math-ratio-s1",
+        "name": "小满",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，计算认真，但容易把化简比和求比值弄混。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6math-ratio-s2",
+        "name": "阿哲",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，反应快，喜欢用比例的基本性质快速解比例。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6math-ratio-t1",
+      "type": "slide",
+      "order": 1,
+      "title": "比和比例：从调配果汁到地图比例尺",
+      "actions": [
+        {
+          "id": "t1_a1",
+          "type": "spotlight",
+          "elementId": "t1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t1_s1",
+          "text": "同学们好，我是王老师。调一杯好喝的果汁要按比例加水，看地图也要用到比例尺。今天我们就从果汁说起，把比和比例一次学明白。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t1_s1.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-ratio-t1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "t1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 数学</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">比和比例：从调配果汁到地图比例尺</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">第四单元 · 比的意义、化简比、比例与比例尺</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🧃 认识比</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">理解比、前项、后项和比值，会化简比</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">⚖️ 比和比例</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道比和比例的区别与联系，会解比例</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🗺️ 实际应用</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">会按比分配，会求比例尺和实际距离</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 准备好草稿纸，跟着王老师算一算。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始今天的学习！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-ratio",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6math-ratio-t2",
+      "type": "slide",
+      "order": 2,
+      "title": "比：两个数相除又叫做两个数的比",
+      "actions": [
+        {
+          "id": "t2_hl1",
+          "type": "spotlight",
+          "elementId": "t2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t2_sp1",
+          "text": "两个数相除又叫做两个数的比。3 比 2 读作 3 比 2，前项是 3，后项是 2，比值是 3 除以 2 等于 1.5。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t2_sp1.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t2_sp1.wav"
+        },
+        {
+          "id": "t2_hl2",
+          "type": "spotlight",
+          "elementId": "t2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t2_sp2",
+          "text": "化简比利用比的基本性质，前后项同时乘或除以相同的数，0 除外。12 比 18 同时除以 6，化简成 2 比 3。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t2_sp2.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t2_sp2.wav"
+        },
+        {
+          "id": "t2_hl3",
+          "type": "spotlight",
+          "elementId": "t2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t2_sp3",
+          "text": "注意区分：化简比的结果还是一个比，求比值的结果是一个数。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t2_sp3.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-ratio-t2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "t2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">比：两个数相除又叫做两个数的比</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">比表示两个数量之间的倍比关系</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧃 认识比</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">3∶2 读作 3 比 2，比号前面的数叫前项，后面的数叫后项。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">前项除以后项的商叫比值：3∶2 = 3 ÷ 2 = 3/2 = 1.5。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">果汁和水的比是 3∶2，表示果汁是水的 3/2。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">✂️ 化简比</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">12∶18 = (12÷6)∶(18÷6) = 2∶3</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">0.5∶0.2 = 5∶2</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">1/2∶1/3 = 3∶2（先乘 6 化为整数比）</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">比的基本性质：比的前项和后项同时乘或除以相同的数（0 除外），比值不变。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 区分：化简比的结果仍是一个比，如 2∶3；求比值的结果是一个数，如 3/2。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-ratio",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6math-ratio-t3",
+      "type": "slide",
+      "order": 3,
+      "title": "比和比例：一字之差，意思不同",
+      "actions": [
+        {
+          "id": "t3_hl1",
+          "type": "spotlight",
+          "elementId": "t3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t3_sp1",
+          "text": "比和比例一字之差。比由两个数组成，比如 3 比 2；比例由四个数组成，表示两个比相等，比如 3 比 2 等于 6 比 4。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t3_sp1.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t3_sp1.wav"
+        },
+        {
+          "id": "t3_hl2",
+          "type": "spotlight",
+          "elementId": "t3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t3_sp2",
+          "text": "比例的基本性质是：两个外项的积等于两个内项的积。在 3 比 2 等于 6 比 4 中，3 乘 4 等于 2 乘 6，都是 12。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t3_sp2.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t3_sp2.wav"
+        },
+        {
+          "id": "t3_hl3",
+          "type": "spotlight",
+          "elementId": "t3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t3_sp3",
+          "text": "解比例时，先根据外项积等于内项积列出方程，再解方程并检验。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t3_sp3.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-ratio-t3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "t3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">比和比例：一字之差，意思不同</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">表示两个比相等的式子叫做比例</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚖️ 比 vs 比例</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">比：3∶2，由两个数组成，表示两个数的倍比关系。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">比例：3∶2 = 6∶4，由四个数组成，表示两个比相等。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">比例的基本性质：两个外项的积等于两个内项的积。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">在 3∶2 = 6∶4 中，3 和 4 是外项，2 和 6 是内项。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧩 解比例</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">根据比例的基本性质，把比例转化成方程。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">例：x∶4 = 3∶2 → 2x = 12 → x = 6。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">检验：3∶2 = 1.5，6∶4 = 1.5，比值相等。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">比是“两个数的关系”，比例是“两个比相等”。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 解比例四步：写比例 → 外项积等于内项积 → 解方程 → 检验。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-ratio",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6math-ratio-t4",
+      "type": "slide",
+      "order": 4,
+      "title": "按比分配与比例尺：比在生活中的应用",
+      "actions": [
+        {
+          "id": "t4_hl1",
+          "type": "spotlight",
+          "elementId": "t4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t4_sp1",
+          "text": "按比分配分三步：先求总份数，3 加 2 等于 5 份；再求每份，500 除以 5 等于 100 毫升；最后分别乘 3 和 2，得到 300 和 200 毫升。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t4_sp1.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t4_sp1.wav"
+        },
+        {
+          "id": "t4_hl2",
+          "type": "spotlight",
+          "elementId": "t4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t4_sp2",
+          "text": "比例尺等于图上距离比实际距离。比例尺 1 比 100000，表示图上 1 厘米相当于实际 100000 厘米，也就是 1 千米。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t4_sp2.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t4_sp2.wav"
+        },
+        {
+          "id": "t4_hl3",
+          "type": "spotlight",
+          "elementId": "t4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "t4_sp3",
+          "text": "求实际距离时别忘了单位换算：1 千米等于 100000 厘米。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t4_sp3.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-ratio-t4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "t4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">按比分配与比例尺：比在生活中的应用</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">把总数按一定的比分成几部分，叫按比分配</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🍹 按比分配</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">把 500 毫升果汁按 3∶2 分给两人。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">总份数：3 + 2 = 5；每份：500 ÷ 5 = 100（毫升）。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">甲：100 × 3 = 300（毫升）；乙：100 × 2 = 200（毫升）。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🗺️ 比例尺</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">图上距离∶实际距离 = 比例尺。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">比例尺 1∶100000 表示图上 1 厘米相当于实际 100000 厘米，即 1 千米。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">图上 3 厘米：实际距离 = 3 × 100000 = 300000 厘米 = 3 千米。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">按比分配：先求总份数，再求每份，最后求各部分。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 比例尺通常写成前项是 1 的比；注意单位换算：1 千米 = 100000 厘米。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-ratio",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6math-ratio-t5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "t5_sp1",
+          "text": "接下来做 5 道小题，先自己算一算，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t5_sp1.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "t5_q1",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "3/5",
+                "value": "A"
+              },
+              {
+                "label": "5/3",
+                "value": "B"
+              },
+              {
+                "label": "8",
+                "value": "C"
+              },
+              {
+                "label": "15",
+                "value": "D"
+              }
+            ],
+            "analysis": "比值 = 前项 ÷ 后项 = 3 ÷ 5 = 3/5。",
+            "question": "3∶5 的比值是多少？",
+            "hasAnswer": true
+          },
+          {
+            "id": "t5_q2",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "2∶3",
+                "value": "A"
+              },
+              {
+                "label": "3∶2",
+                "value": "B"
+              },
+              {
+                "label": "6∶9",
+                "value": "C"
+              },
+              {
+                "label": "12/18",
+                "value": "D"
+              }
+            ],
+            "analysis": "前项和后项同时除以最大公因数 6：12÷6=2，18÷6=3，所以是 2∶3。",
+            "question": "化简比 12∶18 的结果是？",
+            "hasAnswer": true
+          },
+          {
+            "id": "t5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "3∶2",
+                "value": "A"
+              },
+              {
+                "label": "3∶2 = 6∶4",
+                "value": "B"
+              },
+              {
+                "label": "3 + 2 = 5",
+                "value": "C"
+              },
+              {
+                "label": "3 × 2 = 6",
+                "value": "D"
+              }
+            ],
+            "analysis": "表示两个比相等的式子叫比例，3∶2 = 6∶4 符合定义。",
+            "question": "下面哪一个是比例？",
+            "hasAnswer": true
+          },
+          {
+            "id": "t5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "6",
+                "value": "A"
+              },
+              {
+                "label": "12",
+                "value": "B"
+              },
+              {
+                "label": "8",
+                "value": "C"
+              },
+              {
+                "label": "3",
+                "value": "D"
+              }
+            ],
+            "analysis": "外项是 3 和 4，它们的积是 3 × 4 = 12，正好等于内项 2 × 6 = 12。",
+            "question": "在比例 3∶2 = 6∶4 中，两个外项的积是多少？",
+            "hasAnswer": true
+          },
+          {
+            "id": "t5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "200 毫升",
+                "value": "A"
+              },
+              {
+                "label": "300 毫升",
+                "value": "B"
+              },
+              {
+                "label": "350 毫升",
+                "value": "C"
+              },
+              {
+                "label": "150 毫升",
+                "value": "D"
+              }
+            ],
+            "analysis": "总份数 3 + 2 = 5，每份 500 ÷ 5 = 100 毫升，甲占 3 份，是 100 × 3 = 300 毫升。",
+            "question": "把 500 毫升果汁按 3∶2 分给甲、乙两人，甲分得多少毫升？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6math-ratio",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6math-ratio-t6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：比和比例四句话",
+      "actions": [
+        {
+          "id": "t6_sp1",
+          "text": "今天我们认识了比和比值，学会了化简比和解比例，还解决了按比分配和比例尺的问题。记住：比是两个数的关系，比例是两个比相等。课后用 3 比 2 给家人调一杯果汁吧，下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-ratio/audio/t6_sp1.wav",
+          "audioUrl": "/courses/stage-6math-ratio/audio/t6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-ratio-t6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "t6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：比和比例四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">抓住定义和性质，比和比例的题就不难</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "t6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 比</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">两个数相除叫比；前项 ÷ 后项 = 比值。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 化简比</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">前后项同乘或除以相同的数（0 除外），结果仍是比。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 比例</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">表示两个比相等的式子；外项积 = 内项积。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 应用</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">按比分配先求总份数；比例尺 = 图上距离∶实际距离。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "t6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：用 3∶2 的比例给家人调一杯果汁，算一算各需要多少毫升。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-ratio",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级数学：比和比例的区别与联系，用调配果汁和地图比例尺的例子讲解，最后出应用题。",
+    "generationComplete": true
+  }
+}

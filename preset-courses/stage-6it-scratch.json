@@ -1,0 +1,1371 @@
+{
+  "stage": {
+    "id": "stage-6it-scratch",
+    "name": "Scratch 编程入门：做一个“小猫接苹果”小游戏",
+    "agentIds": [
+      "gen-stage-6it-scratch-teacher",
+      "gen-stage-6it-scratch-s1",
+      "gen-stage-6it-scratch-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级信息科技：Scratch 界面、角色与坐标、事件/运动/循环/条件/变量积木，分步完成小猫接苹果游戏，配 4 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6it-scratch-teacher",
+        "name": "陈老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级信息科技的老师，讲课像搭积木一样一步一步来，每写一段脚本都会解释为什么。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6it-scratch-s1",
+        "name": "小星",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，喜欢玩游戏，第一次编程，常常忘记点击绿旗运行。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6it-scratch-s2",
+        "name": "阿宇",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，动手快，喜欢自己加新功能，偶尔会漏掉“重复执行”。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6it-scratch-q1",
+      "type": "slide",
+      "order": 1,
+      "title": "Scratch 编程入门：做一个“小猫接苹果”小游戏",
+      "actions": [
+        {
+          "id": "q1_a1",
+          "type": "spotlight",
+          "elementId": "q1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q1_s1",
+          "text": "同学们好，我是陈老师。今天我们不玩游戏，而是自己做一个游戏——小猫接苹果。在 Scratch 里，编程就像搭积木一样简单，只要把积木按顺序拼起来，角色就会听你的话。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q1_s1.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6it-scratch-q1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "q1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 181 0 Q 196 0 196 15 L 196 15 Q 196 30 181 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 信息科技</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 196,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                196,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">Scratch 编程入门：做一个“小猫接苹果”小游戏</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">图形化编程 · 角色、积木、变量与事件</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🎭 认识 Scratch</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">了解舞台、角色和坐标</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🧱 会用积木</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">掌握事件、运动、循环、条件、变量积木</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🎮 做出小游戏</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">独立完成一个可玩的小猫接苹果</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 打开 Scratch 网页或软件，跟着陈老师一步一步做。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始编程之旅！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6it-scratch",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6it-scratch-q2",
+      "type": "slide",
+      "order": 2,
+      "title": "认识 Scratch：角色、舞台和积木",
+      "actions": [
+        {
+          "id": "q2_hl1",
+          "type": "spotlight",
+          "elementId": "q2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q2_sp1",
+          "text": "先认识界面。舞台是程序展示的地方，宽 480、高 360；角色是在舞台上表演的对象，比如小猫和苹果。x 坐标控制左右，y 坐标控制上下。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q2_sp1.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q2_sp1.wav"
+        },
+        {
+          "id": "q2_hl2",
+          "type": "spotlight",
+          "elementId": "q2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q2_sp2",
+          "text": "常用的积木有四类：事件里“当绿旗被点击”，运动里“移动”和“移到 x y”，控制里“重复执行”和“如果那么”，还有侦测和变量。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q2_sp2.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q2_sp2.wav"
+        },
+        {
+          "id": "q2_hl3",
+          "type": "spotlight",
+          "elementId": "q2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q2_sp3",
+          "text": "记住：每个程序都从“当绿旗被点击”开始，点击绿旗程序就会运行。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q2_sp3.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6it-scratch-q2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "q2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 181 0 Q 196 0 196 15 L 196 15 Q 196 30 181 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">认识 Scratch</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 196,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                196,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">认识 Scratch：角色、舞台和积木</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">像搭积木一样，把程序一块块拼起来</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🎭 角色与舞台</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">舞台：程序展示的地方，宽 480、高 360。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">角色：舞台上表演的对象，比如小猫、苹果。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">坐标：x 控制左右，y 控制上下；小猫初始位置可设为 x=0，y=-120。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧱 四类常用积木</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">事件：当绿旗被点击（程序开始）。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">运动：移动 10 步、移到 x:__ y:__。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">控制：重复执行、如果……那么。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">侦测与变量：碰到角色？、得分变量。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">每个程序都从“当绿旗被点击”开始。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 积木只能从上往下拼，积木的形状决定了它能放在哪里。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6it-scratch",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6it-scratch-q3",
+      "type": "slide",
+      "order": 3,
+      "title": "让小猫跟着鼠标左右移动",
+      "actions": [
+        {
+          "id": "q3_hl1",
+          "type": "spotlight",
+          "elementId": "q3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q3_sp1",
+          "text": "先给小猫写脚本：当绿旗被点击，移到 x 等于 0、y 等于 -120，也就是舞台底部中间。然后重复执行：把 x 坐标设为鼠标的 x 坐标。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q3_sp1.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q3_sp1.wav"
+        },
+        {
+          "id": "q3_hl2",
+          "type": "spotlight",
+          "elementId": "q3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q3_sp2",
+          "text": "找积木时，事件在黄色，运动在蓝色，侦测在浅蓝色，控制在橙色。把“鼠标的 x 坐标”放进“将 x 坐标设为”的空白里。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q3_sp2.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q3_sp2.wav"
+        },
+        {
+          "id": "q3_hl3",
+          "type": "spotlight",
+          "elementId": "q3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q3_sp3",
+          "text": "用“重复执行”让小猫一直跟着鼠标左右移动，点击绿旗试试看！",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q3_sp3.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6it-scratch-q3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "q3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">第一步</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">让小猫跟着鼠标左右移动</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">用运动积木控制小猫</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🐱 小猫的脚本</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">当绿旗被点击</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">移到 x: 0 y: -120</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">重复执行：</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">将 x 坐标设为（鼠标的 x 坐标）</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧩 积木在哪里</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">事件：“当绿旗被点击”</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">运动：“移到 x:__ y:__”“将 x 坐标设为__”</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">侦测：“鼠标的 x 坐标”</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">控制：“重复执行”</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">用“重复执行”让动作一直进行。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 把 x 坐标设为鼠标的 x 坐标，小猫就只能左右移动，不会上下乱跑。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6it-scratch",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6it-scratch-q4",
+      "type": "slide",
+      "order": 4,
+      "title": "让苹果掉下来，接到就加分",
+      "actions": [
+        {
+          "id": "q4_hl1",
+          "type": "spotlight",
+          "elementId": "q4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q4_sp1",
+          "text": "再给苹果写脚本：绿旗点击时把得分设为 0。重复执行：先移到上方随机位置，再重复执行直到 y 坐标小于 -160，每次将 y 坐标增加 -5，苹果就往下掉了。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q4_sp1.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q4_sp1.wav"
+        },
+        {
+          "id": "q4_hl2",
+          "type": "spotlight",
+          "elementId": "q4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q4_sp2",
+          "text": "如果苹果碰到小猫，就把得分增加 1。新建变量“得分”，勾选后它会显示在舞台上。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q4_sp2.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q4_sp2.wav"
+        },
+        {
+          "id": "q4_hl3",
+          "type": "spotlight",
+          "elementId": "q4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "q4_sp3",
+          "text": "回顾一下，程序的三要素是：顺序、循环和条件判断。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q4_sp3.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6it-scratch-q4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "q4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">第二步</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">让苹果掉下来，接到就加分</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">用变量记录得分，用条件判断是否接到</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🍎 苹果的脚本</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">当绿旗被点击：将得分设为 0</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">重复执行：移到 x（-200 到 200 随机）y 180</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">重复执行直到 y 坐标 &lt; -160：将 y 坐标增加 -5</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">如果碰到小猫：将得分增加 1</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🏆 显示得分</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">新建变量“得分”，勾选显示在舞台上。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">苹果碰到小猫后，重新从上方随机位置掉下。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">可以再加音效或“碰到边缘就反弹”，让游戏更好玩。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">编程三要素：顺序、循环、条件判断。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 变量就像一个小盒子，用来存放会变化的数字，比如得分、生命值。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6it-scratch",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6it-scratch-q5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：4 道题检验一下",
+      "actions": [
+        {
+          "id": "q5_sp1",
+          "text": "接下来做 4 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q5_sp1.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "q5_q1",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "当绿旗被点击",
+                "value": "A"
+              },
+              {
+                "label": "移动 10 步",
+                "value": "B"
+              },
+              {
+                "label": "重复执行",
+                "value": "C"
+              },
+              {
+                "label": "说“你好”",
+                "value": "D"
+              }
+            ],
+            "analysis": "点击绿旗后，程序从“当绿旗被点击”这块事件积木开始运行。",
+            "question": "在 Scratch 中，让程序开始的常见积木是？",
+            "hasAnswer": true
+          },
+          {
+            "id": "q5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "小猫的 y 坐标",
+                "value": "A"
+              },
+              {
+                "label": "小猫的 x 坐标",
+                "value": "B"
+              },
+              {
+                "label": "苹果的 x 坐标",
+                "value": "C"
+              },
+              {
+                "label": "舞台的大小",
+                "value": "D"
+              }
+            ],
+            "analysis": "x 坐标控制左右位置，把小猫的 x 坐标设为鼠标的 x 坐标，小猫就会左右跟随鼠标。",
+            "question": "想让小猫一直跟着鼠标左右移动，应该把什么设为“鼠标的 x 坐标”？",
+            "hasAnswer": true
+          },
+          {
+            "id": "q5_q3",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "重复执行：将 y 坐标增加 -5",
+                "value": "A"
+              },
+              {
+                "label": "只移动一次 10 步",
+                "value": "B"
+              },
+              {
+                "label": "停止全部脚本",
+                "value": "C"
+              },
+              {
+                "label": "切换背景",
+                "value": "D"
+              }
+            ],
+            "analysis": "用“重复执行”让苹果不断向下移动，y 坐标每次减少 5，就实现了掉落。",
+            "question": "要让苹果不断从上方掉落，最合适的积木是？",
+            "hasAnswer": true
+          },
+          {
+            "id": "q5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "决定舞台大小",
+                "value": "A"
+              },
+              {
+                "label": "存放会变化的分数",
+                "value": "B"
+              },
+              {
+                "label": "控制角色造型",
+                "value": "C"
+              },
+              {
+                "label": "让电脑变快",
+                "value": "D"
+              }
+            ],
+            "analysis": "变量用来存放会变化的数值，这里记录玩家接到的苹果数量。",
+            "question": "变量“得分”在游戏里起什么作用？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6it-scratch",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6it-scratch-q6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：做游戏四步走",
+      "actions": [
+        {
+          "id": "q6_sp1",
+          "text": "今天我们做出了自己的第一个小游戏——小猫接苹果。记住顺序、循环、条件判断这三件法宝。课后试着给它加音效或者第二个苹果，让你的游戏更好玩吧，下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6it-scratch/audio/q6_sp1.wav",
+          "audioUrl": "/courses/stage-6it-scratch/audio/q6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6it-scratch-q6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "q6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：做游戏四步走</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">顺序、循环、条件判断，是编程的三件法宝</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "q6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 认识角色与舞台</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">舞台 480×360，x 控制左右，y 控制上下。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 事件开始</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">程序从“当绿旗被点击”开始运行。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 运动与循环</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">重复执行让小猫跟随鼠标、苹果不断掉落。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 变量与条件</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">用变量记分，用“如果碰到”判断是否接到。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "q6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：给“小猫接苹果”加一个音效或第二个苹果，让它更好玩。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6it-scratch",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级信息科技：用 Scratch 做一个“小猫接苹果”的小游戏，分步骤讲解需要哪些角色、积木和变量。",
+    "generationComplete": true
+  }
+}

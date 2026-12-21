@@ -1,0 +1,1413 @@
+{
+  "stage": {
+    "id": "stage-6math-fractions",
+    "name": "分数乘除法：切披萨也能学明白",
+    "agentIds": [
+      "gen-stage-6math-fractions-teacher",
+      "gen-stage-6math-fractions-s1",
+      "gen-stage-6math-fractions-s2"
+    ],
+    "createdAt": 1797822540262,
+    "updatedAt": 1797823847883,
+    "whiteboard": [
+      {
+        "id": "whiteboard_vD_z7KJ9pz",
+        "elements": [],
+        "animations": [],
+        "background": {
+          "type": "solid",
+          "color": "#ffffff"
+        },
+        "viewportSize": 1000,
+        "viewportRatio": 0.5625
+      }
+    ],
+    "description": "六年级数学第一单元：分数乘整数、分数乘分数、倒数与分数除法，用披萨和分蛋糕的例子讲清楚，附 5 道由易到难的练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6math-fractions-teacher",
+        "name": "王老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级数学的王老师，说话慢，爱用披萨、蛋糕这些吃的打比方，每讲一个公式都会先带着学生算一遍。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6math-fractions-s1",
+        "name": "小满",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，计算认真但有点怕约分，遇到不懂的会小声问为什么。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6math-fractions-s2",
+        "name": "阿哲",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，反应快，喜欢抢答，学会了会主动把步骤讲给同学听。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6math-fractions-m1",
+      "type": "slide",
+      "order": 1,
+      "title": "分数乘除法：切披萨也能学明白",
+      "actions": [
+        {
+          "id": "m1_a1",
+          "type": "spotlight",
+          "elementId": "m1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m1_s1",
+          "text": "同学们好，我是王老师。今天我们从一块披萨出发，把分数乘法和分数除法彻底弄明白。只要跟着算，你会发现它们一点都不难。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m1_s1.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-fractions-m1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "m1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 数学</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">分数乘除法：切披萨也能学明白</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">第一单元 · 分数乘法与分数除法</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">✖️ 分数乘整数</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道怎么算，还能先约分再计算</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🍕 分数乘分数</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">用面积图理解分子乘分子、分母乘分母</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">➗ 倒数与除法</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">明白为什么除以一个数等于乘它的倒数</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 准备好纸和笔，跟着王老师边听边算。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始今天的数学课！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-fractions",
+      "createdAt": 1797822540262,
+      "outlineId": "o1",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6math-fractions-m2",
+      "type": "slide",
+      "order": 2,
+      "title": "分数乘整数：分子乘整数，分母不变",
+      "actions": [
+        {
+          "id": "m2_hl1",
+          "type": "spotlight",
+          "elementId": "m2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m2_sp1",
+          "text": "先看加法。3/8 加 3/8，分母不变，分子 3 加 3 等于 6，得到 6/8，约分就是 3/4。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m2_sp1.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m2_sp1.wav"
+        },
+        {
+          "id": "m2_hl2",
+          "type": "spotlight",
+          "elementId": "m2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m2_sp2",
+          "text": "再看乘法。3/8 乘 2，分子 3 乘 2 等于 6，分母 8 不变，还是 6/8。先约分会更简便。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m2_sp2.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m2_sp2.wav"
+        },
+        {
+          "id": "m2_hl3",
+          "type": "spotlight",
+          "elementId": "m2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m2_sp3",
+          "text": "记住这句口诀：分数乘整数，分子和整数相乘，分母不变，能约分的先约分。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m2_sp3.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-fractions-m2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "m2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">分数乘整数：分子乘整数，分母不变</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">比如 3/8 × 2，就是求 2 个 3/8 相加是多少</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧮 先用加法想</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">3/8 + 3/8 = (3 + 3)/8 = 6/8</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">6/8 约分后是 3/4。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">2 个 3/8 相加，正好是 3/4。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚡ 再用乘法算</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">3/8 × 2 = (3 × 2)/8 = 6/8</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">约分后等于 3/4。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">也可以先约分：2 和 8 约成 1 和 4，直接得 3/4。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：分数乘整数，分子和整数相乘，分母不变，能约分的先约分。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 计算结果是 6/8 时，别忘了化成最简分数 3/4 哦。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-fractions",
+      "createdAt": 1797822540262,
+      "outlineId": "o2",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6math-fractions-m3",
+      "type": "slide",
+      "order": 3,
+      "title": "分数乘分数：分子乘分子，分母乘分母",
+      "actions": [
+        {
+          "id": "m3_hl1",
+          "type": "spotlight",
+          "elementId": "m3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m3_sp1",
+          "text": "我们画一张长方形纸。先分成 2 份取 1 份，再把这一份分成 4 份取 3 份，阴影部分正好是整张纸的 3/8。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m3_sp1.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m3_sp1.wav"
+        },
+        {
+          "id": "m3_hl2",
+          "type": "spotlight",
+          "elementId": "m3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m3_sp2",
+          "text": "写成算式就是 1/2 乘 3/4，分子 1 乘 3 得 3，分母 2 乘 4 得 8，结果是 3/8。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m3_sp2.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m3_sp2.wav"
+        },
+        {
+          "id": "m3_hl3",
+          "type": "spotlight",
+          "elementId": "m3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m3_sp3",
+          "text": "所以分数乘分数的口诀是：分子乘分子，分母乘分母，能约分的先约分。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m3_sp3.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-fractions-m3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "m3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">分数乘分数：分子乘分子，分母乘分母</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">用面积来理解：1/2 × 3/4 就是求 1/2 的 3/4 是多少</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🍕 画图理解</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">把一张长方形纸先平均分成 2 份，取其中 1 份。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">再把这 1 份平均分成 4 份，取其中 3 份。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">这一块正好是整张纸的 3/8。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">✍️ 直接计算</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">1/2 × 3/4 = (1 × 3)/(2 × 4) = 3/8</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">分子乘分子作分子，分母乘分母作分母。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">先约分再计算，结果更不容易错。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：分数乘分数，分子乘分子，分母乘分母，能约分的先约分。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 试一试 2/3 × 3/4：先约分，2 和 4 约成 1 和 2，两个 3 约成 1，结果等于 1/2。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-fractions",
+      "createdAt": 1797822540262,
+      "outlineId": "o3",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6math-fractions-m4",
+      "type": "slide",
+      "order": 4,
+      "title": "倒数与分数除法：除以一个数，等于乘它的倒数",
+      "actions": [
+        {
+          "id": "m4_hl1",
+          "type": "spotlight",
+          "elementId": "m4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m4_sp1",
+          "text": "先认识倒数。3/4 的倒数是 4/3，它们相乘等于 1。记住，0 没有倒数。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m4_sp1.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m4_sp1.wav"
+        },
+        {
+          "id": "m4_hl2",
+          "type": "spotlight",
+          "elementId": "m4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m4_sp2",
+          "text": "除以一个数，就是乘它的倒数。4 除以 1/2 等于 4 乘 2 等于 8。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m4_sp2.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m4_sp2.wav"
+        },
+        {
+          "id": "m4_hl3",
+          "type": "spotlight",
+          "elementId": "m4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "m4_sp3",
+          "text": "把口诀再读一遍：除以一个不等于 0 的数，等于乘这个数的倒数。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m4_sp3.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-fractions-m4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "m4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">倒数与分数除法：除以一个数，等于乘它的倒数</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">先认识倒数：乘积是 1 的两个数互为倒数</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔄 什么是倒数</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">3/4 的倒数是 4/3，因为 3/4 × 4/3 = 1。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">5 的倒数是 1/5；1 的倒数是 1。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">0 没有倒数，因为没有任何数乘 0 等于 1。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">➗ 分数除法怎么算</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">4 ÷ 1/2 = 4 × 2 = 8</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">把 4 个披萨每半个分一份，正好分成 8 份。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">4/5 ÷ 2 = 4/5 × 1/2 = 2/5</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：除以一个不等于 0 的数，等于乘这个数的倒数。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 注意：0 不能作除数，0 也没有倒数。计算时先把除号变乘号，再换成倒数。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-fractions",
+      "createdAt": 1797822540262,
+      "outlineId": "o4",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6math-fractions-m5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "m5_sp1",
+          "text": "接下来做 5 道小题，从易到难。先自己想，再点选项，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m5_sp1.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "m5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "15/10",
+                "value": "A"
+              },
+              {
+                "label": "3/2",
+                "value": "B"
+              },
+              {
+                "label": "3/5",
+                "value": "C"
+              },
+              {
+                "label": "8/10",
+                "value": "D"
+              }
+            ],
+            "analysis": "3/10 × 5 = (3 × 5)/10 = 15/10，约分后是 3/2。也可以先约分：5 和 10 约成 1 和 2，得 3/2。",
+            "question": "3/10 × 5 = ？",
+            "hasAnswer": true
+          },
+          {
+            "id": "m5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "6/7",
+                "value": "A"
+              },
+              {
+                "label": "1/2",
+                "value": "B"
+              },
+              {
+                "label": "5/12",
+                "value": "C"
+              },
+              {
+                "label": "2/4",
+                "value": "D"
+              }
+            ],
+            "analysis": "先约分：2 和 4 约成 1 和 2，两个 3 约成 1，结果是 1/2。",
+            "question": "2/3 × 3/4 = ？",
+            "hasAnswer": true
+          },
+          {
+            "id": "m5_q3",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "6/5",
+                "value": "A"
+              },
+              {
+                "label": "5/6",
+                "value": "B"
+              },
+              {
+                "label": "6",
+                "value": "C"
+              },
+              {
+                "label": "1/6",
+                "value": "D"
+              }
+            ],
+            "analysis": "把分子和分母调换位置，5/6 的倒数是 6/5，因为 5/6 × 6/5 = 1。",
+            "question": "5/6 的倒数是多少？",
+            "hasAnswer": true
+          },
+          {
+            "id": "m5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "8/5",
+                "value": "A"
+              },
+              {
+                "label": "2/5",
+                "value": "B"
+              },
+              {
+                "label": "5/8",
+                "value": "C"
+              },
+              {
+                "label": "1/5",
+                "value": "D"
+              }
+            ],
+            "analysis": "除以 2 等于乘 1/2：4/5 × 1/2 = 4/10 = 2/5。",
+            "question": "4/5 ÷ 2 = ？",
+            "hasAnswer": true
+          },
+          {
+            "id": "m5_q5",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "1/2 米",
+                "value": "A"
+              },
+              {
+                "label": "3/8 米",
+                "value": "B"
+              },
+              {
+                "label": "1/4 米",
+                "value": "C"
+              },
+              {
+                "label": "2/3 米",
+                "value": "D"
+              }
+            ],
+            "analysis": "求 3/4 的 2/3 是多少，用乘法：3/4 × 2/3 = 6/12 = 1/2（米）。",
+            "question": "一根绳子长 3/4 米，用去它的 2/3，用去多少米？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6math-fractions",
+      "createdAt": 1797822540262,
+      "outlineId": "o5",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6math-fractions-m6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：分数乘除法四句话",
+      "actions": [
+        {
+          "id": "m6_sp1",
+          "text": "今天我们从切披萨出发，学会了分数乘整数、分数乘分数和分数除法。记住先约分再计算，结果化成最简分数。课后把 4 除以 1/2 的道理讲给爸爸妈妈听吧，我们下节课见！",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-fractions/audio/m6_sp1.wav",
+          "audioUrl": "/courses/stage-6math-fractions/audio/m6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-fractions-m6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "m6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：分数乘除法四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">把这四句话记住，做题就不容易出错</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "m6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 分数乘整数</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">分子和整数相乘，分母不变，能约分先约分。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 分数乘分数</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">分子乘分子，分母乘分母，结果化成最简分数。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 倒数</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">乘积是 1 的两个数互为倒数；0 没有倒数。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 分数除法</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">除以一个不等于 0 的数，等于乘这个数的倒数。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "m6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后小任务：给爸爸妈妈讲一讲，为什么 4 ÷ 1/2 = 8？</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-fractions",
+      "createdAt": 1797822540262,
+      "outlineId": "o6",
+      "updatedAt": 1797822540262
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797822540262,
+    "updatedAt": 1797822540262,
+    "requirement": "六年级数学：分数乘除法，用切披萨和分蛋糕的例子讲清楚",
+    "generationComplete": true
+  }
+}

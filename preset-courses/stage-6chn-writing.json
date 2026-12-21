@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6chn-writing",
+    "name": "习作：把一件事写具体",
+    "agentIds": [
+      "gen-stage-6chn-writing-teacher",
+      "gen-stage-6chn-writing-s1",
+      "gen-stage-6chn-writing-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级语文习作方法课：把过程放慢、动作语言心理三种描写、写作提纲与修改检查，配 5 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6chn-writing-teacher",
+        "name": "周老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级语文的周老师，改作文很细致，喜欢用“笼统句”和“具体句”对比着讲。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6chn-writing-s1",
+        "name": "小语",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，爱写作文但总被说不够具体，愿意跟着老师把句子改细。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6chn-writing-s2",
+        "name": "小博",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，写作文速度快，但常常只写结果，不爱写细节。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6chn-writing-w1",
+      "type": "slide",
+      "order": 1,
+      "title": "习作：把一件事写具体",
+      "actions": [
+        {
+          "id": "w1_a1",
+          "type": "spotlight",
+          "elementId": "w1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w1_s1",
+          "text": "同学们好，我是周老师。很多同学写作文时总被说“不够具体”，其实不是没内容，而是只写了结果，没把过程放慢。今天我们就以“一次难忘的运动会”为例，学习把一件事写具体。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w1_s1.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-writing-w1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "w1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 语文</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">习作：把一件事写具体</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">写作方法 · 动作、语言、心理描写</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔍 知道问题在哪</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">写不具体，往往是只写结果没写过程</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔑 学会三种描写</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">动作、语言、心理，让画面活起来</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">📝 会列提纲</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">按“开头—经过—结果—感受”安排内容</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 想一想“一次难忘的运动会”，跟着周老师动笔。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始写作课！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-writing",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-writing-w2",
+      "type": "slide",
+      "order": 2,
+      "title": "写不具体，问题出在哪？",
+      "actions": [
+        {
+          "id": "w2_hl1",
+          "type": "spotlight",
+          "elementId": "w2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w2_sp1",
+          "text": "先看这句笼统的话：我参加了跑步比赛，最后赢了，很开心。读者只知道结果，看不到任何画面。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w2_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w2_sp1.wav"
+        },
+        {
+          "id": "w2_hl2",
+          "type": "spotlight",
+          "elementId": "w2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w2_sp2",
+          "text": "再看具体的写法：发令枪响、像离弦的箭冲出去、腿像灌了铅、耳边全是加油声。过程被放慢了，细节被放大了。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w2_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w2_sp2.wav"
+        },
+        {
+          "id": "w2_hl3",
+          "type": "spotlight",
+          "elementId": "w2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w2_sp3",
+          "text": "记住这个诀窍：写具体，就是把过程放慢，把细节放大。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w2_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-writing-w2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "w2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">方法一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">写不具体，问题出在哪？</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">不是没内容，而是只写了“结果”，没写“过程”</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">❌ 笼统的句子</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">“运动会那天，我参加了跑步比赛，最后我赢了，很开心。”</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">只有结果，读者看不到画面，也感受不到紧张。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">✅ 具体的句子</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">“发令枪一响，我像离弦的箭冲了出去……最后一圈，我的腿像灌了铅，耳边全是加油声。”</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">冲过终点那一刻，我一下子坐在地上，笑得合不拢嘴。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">写具体 = 把过程放慢，把细节放大。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 小窍门：把“很开心”“很紧张”这样的词，换成动作和心里的想法。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-writing",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-writing-w3",
+      "type": "slide",
+      "order": 3,
+      "title": "三把钥匙：动作、语言、心理描写",
+      "actions": [
+        {
+          "id": "w3_hl1",
+          "type": "spotlight",
+          "elementId": "w3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w3_sp1",
+          "text": "第一把钥匙是动作描写。弯下腰、撑住膝盖、喘着气、往前跑，一连串动词，让读者仿佛看到了画面。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w3_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w3_sp1.wav"
+        },
+        {
+          "id": "w3_hl2",
+          "type": "spotlight",
+          "elementId": "w3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w3_sp2",
+          "text": "第二把钥匙是语言描写。写清楚是谁说的、怎么说的、说了什么，人物就开口说话了。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w3_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w3_sp2.wav"
+        },
+        {
+          "id": "w3_hl3",
+          "type": "spotlight",
+          "elementId": "w3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w3_sp3",
+          "text": "第三把钥匙是心理描写，写心里的想法。动作、语言、心理三把钥匙一起用，人物就活起来了。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w3_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-writing-w3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "w3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">方法二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">三把钥匙：动作、语言、心理描写</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">让读者“看见”“听见”“感受到”</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🎬 动作描写</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">他弯下腰，双手撑住膝盖，大口大口地喘着气，又一步一步往前跑。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">连续用几个动词，画面就动起来了。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">💬 语言描写</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">“别放弃！还有最后一百米！”同桌在场边扯着嗓子喊。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">写清谁说的、怎么说的、说了什么。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">动作 + 语言 + 心理，人物就“活”起来了。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 心理描写示例：我心想：都跑到这里了，怎么能停下来？再坚持一下！还可以加环境描写烘托气氛。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-writing",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-writing-w4",
+      "type": "slide",
+      "order": 4,
+      "title": "动笔前先列提纲，写完后读一遍",
+      "actions": [
+        {
+          "id": "w4_hl1",
+          "type": "spotlight",
+          "elementId": "w4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w4_sp1",
+          "text": "动笔前先列提纲：开头交代清楚，经过要详写，特别是最紧张、最精彩的部分，结果和感受可以略写。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w4_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w4_sp1.wav"
+        },
+        {
+          "id": "w4_hl2",
+          "type": "spotlight",
+          "elementId": "w4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w4_sp2",
+          "text": "写完后大声读一遍，检查四件事：精彩部分够不够细，有没有三种描写，句子通不通顺，结尾有没有感受。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w4_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w4_sp2.wav"
+        },
+        {
+          "id": "w4_hl3",
+          "type": "spotlight",
+          "elementId": "w4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "w4_sp3",
+          "text": "记住：好文章是改出来的，多读多改才会越来越具体。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w4_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-writing-w4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "w4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">方法三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">动笔前先列提纲，写完后读一遍</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">按“开头—经过—结果—感受”来安排</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🗂️ 写作提纲</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">题目：一次难忘的运动会</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">开头：交代时间、地点、事件（略写）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">经过：赛前紧张—起跑—中途落后—最后冲刺（详写）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">结果与感受：冲过终点、同学欢呼，明白坚持的意义</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">✏️ 修改检查</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">最精彩的部分写详细了吗？</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">用上动作、语言、心理描写了吗？</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">有没有用词重复、句子不通顺？</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">结尾写出自己的感受了吗？</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">好文章是改出来的：写完后大声读一遍，把不具体的地方补上。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 开头不要绕圈子，一两句话交代清楚时间、地点、人物和事情就可以。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-writing",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-writing-w5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "w5_sp1",
+          "text": "接下来做 5 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w5_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "w5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "多用“很开心”“很好”这样的词",
+                "value": "A"
+              },
+              {
+                "label": "把事情的经过放慢，写清细节",
+                "value": "B"
+              },
+              {
+                "label": "只写结果",
+                "value": "C"
+              },
+              {
+                "label": "尽量多写几件事",
+                "value": "D"
+              }
+            ],
+            "analysis": "写具体的关键是把过程放慢、把细节放大，而不是只用评价性的词语。",
+            "question": "要把一件事写具体，最关键的写法是什么？",
+            "hasAnswer": true
+          },
+          {
+            "id": "w5_q2",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "动作描写",
+                "value": "A"
+              },
+              {
+                "label": "语言描写",
+                "value": "B"
+              },
+              {
+                "label": "心理描写",
+                "value": "C"
+              },
+              {
+                "label": "环境描写",
+                "value": "D"
+              }
+            ],
+            "analysis": "句中用了“弯下腰”“撑住”“喘着气”等一连串动词，属于动作描写。",
+            "question": "“他弯下腰，双手撑住膝盖，大口大口地喘着气”这句话主要用了什么描写？",
+            "hasAnswer": true
+          },
+          {
+            "id": "w5_q3",
+            "type": "single",
+            "answer": [
+              "C"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "动作描写",
+                "value": "A"
+              },
+              {
+                "label": "语言描写",
+                "value": "B"
+              },
+              {
+                "label": "心理描写",
+                "value": "C"
+              },
+              {
+                "label": "外貌描写",
+                "value": "D"
+              }
+            ],
+            "analysis": "“我心想”后面写的是人物内心的想法，属于心理描写。",
+            "question": "“我心想：都跑到这里了，怎么能停下来？”属于什么描写？",
+            "hasAnswer": true
+          },
+          {
+            "id": "w5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "比赛当天早上吃什么",
+                "value": "A"
+              },
+              {
+                "label": "比赛前、比赛中和最后冲刺的经过",
+                "value": "B"
+              },
+              {
+                "label": "运动会结束后回家",
+                "value": "C"
+              },
+              {
+                "label": "学校的操场有多大",
+                "value": "D"
+              }
+            ],
+            "analysis": "与中心关系最密切的比赛经过应该详写，其他内容略写或不写。",
+            "question": "写“一次难忘的运动会”，下面哪个部分应该详写？",
+            "hasAnswer": true
+          },
+          {
+            "id": "w5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "我很紧张。",
+                "value": "A"
+              },
+              {
+                "label": "我站在起跑线上，手心全是汗，心跳得像打鼓一样。",
+                "value": "B"
+              },
+              {
+                "label": "我跑得很快。",
+                "value": "C"
+              },
+              {
+                "label": "运动会结束了。",
+                "value": "D"
+              }
+            ],
+            "analysis": "B 句通过“手心全是汗”“心跳得像打鼓”把紧张写得具体可感，其他句子比较笼统。",
+            "question": "下面哪一句最具体生动？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6chn-writing",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-writing-w6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：把一件事写具体四步法",
+      "actions": [
+        {
+          "id": "w6_sp1",
+          "text": "今天我们学习了把一件事写具体的方法：把过程放慢，用上动作、语言、心理三把钥匙，动笔前先列提纲，写完后多读多改。课后就请以“一次难忘的运动会”为题写一段话吧，下节课我们一起分享！",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-writing/audio/w6_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-writing/audio/w6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-writing-w6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "w6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：把一件事写具体四步法</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">记住这四步，作文就能有画面感</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "w6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 把过程放慢</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">不只写结果，更要写清楚事情的经过。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 三把钥匙</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">动作、语言、心理描写，让人物活起来。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 先列提纲</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">开头—经过—结果—感受，重点详写经过。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 多读多改</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">写完后大声读一遍，把不具体的地方补上。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "w6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：以“一次难忘的运动会”为题，用上动作、语言、心理描写写一段话（不少于 150 字）。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-writing",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级语文习作：怎样把一件事写具体？用“一次难忘的运动会”为例，讲清描写方法，并给我一个写作提纲。",
+    "generationComplete": true
+  }
+}

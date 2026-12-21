@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6chn-longmarch",
+    "name": "七律·长征：跟着诗句重走长征路",
+    "agentIds": [
+      "gen-stage-6chn-longmarch-teacher",
+      "gen-stage-6chn-longmarch-s1",
+      "gen-stage-6chn-longmarch-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级语文古诗词：全诗朗读、写作背景、逐联理解、重点词语与中心思想，配 5 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6chn-longmarch-teacher",
+        "name": "周老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级语文的周老师，朗读很有感情，讲古诗时爱先带学生读，再一句一句品。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6chn-longmarch-s1",
+        "name": "小语",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，喜欢朗读古诗，但对“暖”“寒”这样的字眼理解不深，爱提问。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6chn-longmarch-s2",
+        "name": "小博",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，记背快，喜欢抢答诗句意思。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6chn-longmarch-l1",
+      "type": "slide",
+      "order": 1,
+      "title": "七律·长征：跟着诗句重走长征路",
+      "actions": [
+        {
+          "id": "l1_a1",
+          "type": "spotlight",
+          "elementId": "l1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l1_s1",
+          "text": "同学们好，我是周老师。今天我们一起学习毛泽东主席的《七律·长征》。先请大家大声读一遍全诗，再跟着我一句一句读懂它。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l1_s1.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-longmarch-l1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "l1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 语文</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">七律·长征：跟着诗句重走长征路</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">毛泽东 · 六年级上册 古诗词</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">📖 读准读好</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">读准字音，读出七言诗的节奏</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔍 理解诗意</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">弄懂每一联的意思和重点词语</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">❤️ 体会精神</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">感受红军不怕艰难的革命乐观主义精神</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 先大声把全诗读一遍，再跟着周老师品读。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始品读这首诗！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-longmarch",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-longmarch-l2",
+      "type": "slide",
+      "order": 2,
+      "title": "七律·长征：先读全诗，了解背景",
+      "actions": [
+        {
+          "id": "l2_hl1",
+          "type": "spotlight",
+          "elementId": "l2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l2_sp1",
+          "text": "先看全诗。每句七个字，一共八句，每两句为一联，分别是首联、颔联、颈联和尾联。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l2_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l2_sp1.wav"
+        },
+        {
+          "id": "l2_hl2",
+          "type": "spotlight",
+          "elementId": "l2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l2_sp2",
+          "text": "这首诗写于 1935 年 10 月，红军长征即将胜利的时候。一年时间里，红军走了大约二万五千里。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l2_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l2_sp2.wav"
+        },
+        {
+          "id": "l2_hl3",
+          "type": "spotlight",
+          "elementId": "l2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l2_sp3",
+          "text": "读七言诗要注意节奏，比如：红军不怕远征难，万水千山只等闲。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l2_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-longmarch-l2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "l2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">初读全诗</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">七律·长征：先读全诗，了解背景</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">1935 年 10 月，红军长征即将胜利时，毛泽东写下这首诗</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📜 全诗</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">红军不怕远征难，万水千山只等闲。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">五岭逶迤腾细浪，乌蒙磅礴走泥丸。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">金沙水拍云崖暖，大渡桥横铁索寒。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">更喜岷山千里雪，三军过后尽开颜。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🗺️ 写作背景</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">1934 年 10 月红军开始长征，历时一年，行程约二万五千里。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">1935 年 10 月翻过岷山，即将到达陕北。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">诗中写长征途中的艰难险阻和红军的豪迈乐观。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">七律：每句七个字，共八句，分为首联、颔联、颈联、尾联。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 朗读节奏：红军/不怕/远征难，万水/千山/只等闲。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-longmarch",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-longmarch-l3",
+      "type": "slide",
+      "order": 3,
+      "title": "首联、颔联：把大山大河当作平常事",
+      "actions": [
+        {
+          "id": "l3_hl1",
+          "type": "spotlight",
+          "elementId": "l3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l3_sp1",
+          "text": "首联总写：红军不怕远征的艰难，把万水千山都看作平平常常的事。“只等闲”三个字写出了红军的从容。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l3_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l3_sp1.wav"
+        },
+        {
+          "id": "l3_hl2",
+          "type": "spotlight",
+          "elementId": "l3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l3_sp2",
+          "text": "颔联写山：绵延的五岭在红军眼里只是翻腾的细浪，气势磅礴的乌蒙山也只是脚下滚动的泥丸。把大山写小，反衬出红军的高大。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l3_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l3_sp2.wav"
+        },
+        {
+          "id": "l3_hl3",
+          "type": "spotlight",
+          "elementId": "l3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l3_sp3",
+          "text": "记住这种写法：用比喻和夸张，写出红军的乐观豪迈。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l3_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-longmarch-l3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "l3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">品读一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">首联、颔联：把大山大河当作平常事</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">重点理解“只等闲”“腾细浪”“走泥丸”</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📖 首联</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">红军不怕远征难，万水千山只等闲。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">意思：红军不怕长征的艰难，把千山万水都看作平平常常的事。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">等闲：平常、寻常。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⛰️ 颔联</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">五岭逶迤腾细浪，乌蒙磅礴走泥丸。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">意思：绵延的五岭在红军眼里只是翻腾的细浪，磅礴的乌蒙山也只是滚动的泥丸。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">逶迤：弯弯曲曲；磅礴：气势盛大。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">“细浪”“泥丸”把大山写小，反衬出红军形象的高大。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 这里用了比喻和夸张：把五岭比作细浪，把乌蒙山比作泥丸。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-longmarch",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-longmarch-l4",
+      "type": "slide",
+      "order": 4,
+      "title": "颈联、尾联：巧渡金沙江，飞夺泸定桥，翻越岷山",
+      "actions": [
+        {
+          "id": "l4_hl1",
+          "type": "spotlight",
+          "elementId": "l4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l4_sp1",
+          "text": "颈联写水，一暖一寒。金沙江巧渡成功，心情欢快，所以是暖；大渡河铁索桥上夺桥，惊险悲壮，所以是寒。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l4_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l4_sp1.wav"
+        },
+        {
+          "id": "l4_hl2",
+          "type": "spotlight",
+          "elementId": "l4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l4_sp2",
+          "text": "尾联写雪山：翻过千里积雪的岷山，红军更加喜悦，全军都露出了胜利的笑容。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l4_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l4_sp2.wav"
+        },
+        {
+          "id": "l4_hl3",
+          "type": "spotlight",
+          "elementId": "l4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "l4_sp3",
+          "text": "全诗的中心就是：赞美红军不怕艰难险阻的革命乐观主义精神和英雄气概。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l4_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-longmarch-l4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "l4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">品读二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">颈联、尾联：巧渡金沙江，飞夺泸定桥，翻越岷山</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">一“暖”一“寒”，写出两场战斗的不同感受</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌊 颈联</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">金沙水拍云崖暖，大渡桥横铁索寒。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">金沙江：红军巧渡成功，心情欢快，所以“暖”。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">大渡河泸定桥：冒着枪林弹雨夺桥，惊险悲壮，所以“寒”。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🏔️ 尾联</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">更喜岷山千里雪，三军过后尽开颜。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">意思：翻过千里积雪的岷山，红军更加喜悦，全军露出胜利的笑容。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">三军：这里泛指红军队伍；开颜：露出笑脸。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">中心：赞美红军不怕艰难险阻的革命乐观主义精神和英雄气概。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 背诵技巧：按“总写—山—水—雪山”的顺序记，先记首联，再记中间两联，最后记尾联。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-longmarch",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-longmarch-l5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "l5_sp1",
+          "text": "接下来做 5 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l5_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "l5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "李白",
+                "value": "A"
+              },
+              {
+                "label": "毛泽东",
+                "value": "B"
+              },
+              {
+                "label": "杜甫",
+                "value": "C"
+              },
+              {
+                "label": "白居易",
+                "value": "D"
+              }
+            ],
+            "analysis": "《七律·长征》是毛泽东在 1935 年 10 月红军长征即将胜利时写的。",
+            "question": "《七律·长征》的作者是谁？",
+            "hasAnswer": true
+          },
+          {
+            "id": "l5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "拟人",
+                "value": "A"
+              },
+              {
+                "label": "比喻和夸张",
+                "value": "B"
+              },
+              {
+                "label": "排比",
+                "value": "C"
+              },
+              {
+                "label": "反问",
+                "value": "D"
+              }
+            ],
+            "analysis": "把五岭比作细浪、把乌蒙山比作泥丸，并把大山缩小，用了比喻和夸张，写出红军的豪迈乐观。",
+            "question": "“五岭逶迤腾细浪，乌蒙磅礴走泥丸”主要用了什么修辞手法？",
+            "hasAnswer": true
+          },
+          {
+            "id": "l5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "天气的冷热",
+                "value": "A"
+              },
+              {
+                "label": "巧渡金沙江的欢快和飞夺泸定桥的惊险悲壮",
+                "value": "B"
+              },
+              {
+                "label": "江水的温度",
+                "value": "C"
+              },
+              {
+                "label": "红军的衣着",
+                "value": "D"
+              }
+            ],
+            "analysis": "“暖”写出巧渡成功的欢快心情，“寒”写出飞夺泸定桥的惊险悲壮。",
+            "question": "“金沙水拍云崖暖，大渡桥横铁索寒”中的“暖”和“寒”表现了什么？",
+            "hasAnswer": true
+          },
+          {
+            "id": "l5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "陆海空三军",
+                "value": "A"
+              },
+              {
+                "label": "红军队伍",
+                "value": "B"
+              },
+              {
+                "label": "三支敌军",
+                "value": "C"
+              },
+              {
+                "label": "三个人",
+                "value": "D"
+              }
+            ],
+            "analysis": "这里的“三军”泛指红军队伍。",
+            "question": "“更喜岷山千里雪，三军过后尽开颜”中“三军”指的是什么？",
+            "hasAnswer": true
+          },
+          {
+            "id": "l5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "悲伤失望",
+                "value": "A"
+              },
+              {
+                "label": "不怕艰难险阻的革命乐观主义精神和英雄气概",
+                "value": "B"
+              },
+              {
+                "label": "骄傲自满",
+                "value": "C"
+              },
+              {
+                "label": "思乡之情",
+                "value": "D"
+              }
+            ],
+            "analysis": "全诗通过写长征途中的艰难险阻，赞美了红军不怕困难、乐观豪迈的革命英雄主义精神。",
+            "question": "全诗表达了红军怎样的精神？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6chn-longmarch",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6chn-longmarch-l6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：四句话读懂《七律·长征》",
+      "actions": [
+        {
+          "id": "l6_sp1",
+          "text": "今天我们读懂了《七律·长征》：首联总写红军不怕艰难，中间两联写山写水，尾联写翻越岷山后的喜悦。希望大家把这首诗背下来，也把红军不怕困难的精神记在心里。下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-longmarch/audio/l6_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-longmarch/audio/l6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-longmarch-l6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "l6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：四句话读懂《七律·长征》</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">读懂诗句，更要读懂红军的精神</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "l6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 七律常识</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">每句七字，共八句，分首联、颔联、颈联、尾联。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 首联总写</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">红军不怕远征难，万水千山只等闲。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 中间两联</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">五岭乌蒙比作细浪泥丸；金沙暖、大渡寒。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 尾联与中心</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">翻越岷山尽开颜；赞美革命乐观主义精神和英雄气概。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "l6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：有感情地朗读并背诵全诗，把“暖”和“寒”的意思讲给家人听。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-longmarch",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级语文：用讲故事的方式讲解毛泽东的《七律·长征》，解释每一联的意思和表达的情感。",
+    "generationComplete": true
+  }
+}

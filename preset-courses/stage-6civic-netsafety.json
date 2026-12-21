@@ -1,0 +1,1371 @@
+{
+  "stage": {
+    "id": "stage-6civic-netsafety",
+    "name": "网络信息安全：做聪明的数字小公民",
+    "agentIds": [
+      "gen-stage-6civic-netsafety-teacher",
+      "gen-stage-6civic-netsafety-s1",
+      "gen-stage-6civic-netsafety-s2"
+    ],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822797844,
+    "description": "六年级道德与法治：保护个人信息、识别网络骗局、安全文明上网习惯与求助方法，配 4 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6civic-netsafety-teacher",
+        "name": "李老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级道德与法治的李老师，喜欢用真实情景小故事讲道理，说话坚定又亲切。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6civic-netsafety-s1",
+        "name": "小雨",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，喜欢在社交平台分享生活，有时会忽略隐私设置。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6civic-netsafety-s2",
+        "name": "小凯",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，爱玩网络游戏，遇到过陌生人私聊送装备，愿意听老师提醒。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6civic-netsafety-n1",
+      "type": "slide",
+      "order": 1,
+      "title": "网络信息安全：做聪明的数字小公民",
+      "actions": [
+        {
+          "id": "n1_a1",
+          "type": "spotlight",
+          "elementId": "n1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n1_s1",
+          "text": "同学们好，我是李老师。网络能帮我们学习、查资料、和朋友联系，但也藏着一些看不见的风险。今天这节课，我们学习怎样保护自己，做聪明的数字小公民。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n1_s1.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-netsafety-n1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "n1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 196 0 Q 211 0 211 15 L 211 15 Q 211 30 196 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 道德与法治</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 211,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                211,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">网络信息安全：做聪明的数字小公民</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">健康上网 · 保护个人信息与防骗指南</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🪪 保护个人信息</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道哪些信息不能随便告诉陌生人</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🛡️ 识别网络骗局</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">学会一眼看穿常见套路</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">💡 养成好习惯</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">掌握安全上网口诀，遇到问题会求助</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 把安全口诀记在心里，也讲给家人听。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，一起做聪明的数字小公民！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-netsafety",
+      "createdAt": 1797822797844,
+      "outlineId": "o1",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6civic-netsafety-n2",
+      "type": "slide",
+      "order": 2,
+      "title": "个人信息：哪些不能随便告诉陌生人",
+      "actions": [
+        {
+          "id": "n2_hl1",
+          "type": "spotlight",
+          "elementId": "n2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n2_sp1",
+          "text": "先认识敏感个人信息：真实姓名、家庭住址、学校班级、身份证号、家长手机号、银行卡号，还有短信验证码。这些都不能随便告诉陌生人。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n2_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n2_sp1.wav"
+        },
+        {
+          "id": "n2_hl2",
+          "type": "spotlight",
+          "elementId": "n2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n2_sp2",
+          "text": "信息泄露常常发生在这几个场景：陌生链接填资料、免费领皮肤要手机号、晒车票和门牌、随便授权不明 App。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n2_sp2.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n2_sp2.wav"
+        },
+        {
+          "id": "n2_hl3",
+          "type": "spotlight",
+          "elementId": "n2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n2_sp3",
+          "text": "请记住这句话：验证码就像家里的钥匙，任何人索要都不能给。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n2_sp3.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-netsafety-n2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "n2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">个人信息：哪些不能随便告诉陌生人</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">网络不是法外之地，信息泄露可能带来麻烦</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🪪 敏感个人信息</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">真实姓名、家庭住址、学校班级。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">身份证号、家长手机号、银行卡号。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">短信验证码、支付密码、家庭照片。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚠️ 常见泄露场景</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">陌生链接让你填资料领奖品。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">“免费领皮肤”却要你填手机号。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">在社交平台晒车票、门牌号、校服照。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">随手授权来历不明的 App 读取通讯录。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">记住：验证码就像家里的钥匙，任何人索要都不能给。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 在网上填写信息前，先问自己两个问题：这个网站正规吗？真的必须填吗？</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-netsafety",
+      "createdAt": 1797822797844,
+      "outlineId": "o2",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6civic-netsafety-n3",
+      "type": "slide",
+      "order": 3,
+      "title": "常见网络骗局：一眼看穿套路",
+      "actions": [
+        {
+          "id": "n3_hl1",
+          "type": "spotlight",
+          "elementId": "n3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n3_sp1",
+          "text": "游戏里的骗局最常见：免费送皮肤、低价代充、高价收号，只要对方让你先转账或者交保证金，那一定是骗局。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n3_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n3_sp1.wav"
+        },
+        {
+          "id": "n3_hl2",
+          "type": "spotlight",
+          "elementId": "n3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n3_sp2",
+          "text": "还有中奖和刷单：中奖要先交手续费，刷单先给小利再骗大钱。陌生网友要你视频、转账、发验证码，都要立刻拒绝。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n3_sp2.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n3_sp2.wav"
+        },
+        {
+          "id": "n3_hl3",
+          "type": "spotlight",
+          "elementId": "n3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n3_sp3",
+          "text": "防骗记住三不原则：不轻信、不透露、不转账。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n3_sp3.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-netsafety-n3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "n3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">常见网络骗局：一眼看穿套路</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">天上不会掉馅饼，太好的事一定要警惕</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🎮 游戏类骗局</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">“免费送皮肤/装备”，但要先转账或交解冻费。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">低价代充、高价收号，却要先交保证金。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">陌生玩家私聊要你扫码、点链接。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🎁 中奖与刷单</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">“恭喜中奖”，但要先交手续费或税费。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">兼职刷单先给你一点小利，再骗走大钱。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">陌生网友要求视频、转账、发验证码。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">三不原则：不轻信、不透露、不转账。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 遇到可疑情况，先停下来告诉爸爸妈妈或老师，不要自己偷偷处理。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-netsafety",
+      "createdAt": 1797822797844,
+      "outlineId": "o3",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6civic-netsafety-n4",
+      "type": "slide",
+      "order": 4,
+      "title": "安全上网五个好习惯",
+      "actions": [
+        {
+          "id": "n4_hl1",
+          "type": "spotlight",
+          "elementId": "n4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n4_sp1",
+          "text": "安全上网要养成五个好习惯：密码复杂不告诉别人，不点陌生链接，不信免费送、不私自转账，遇到欺凌保存证据告诉大人，还要控制上网时间保护眼睛。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n4_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n4_sp1.wav"
+        },
+        {
+          "id": "n4_hl2",
+          "type": "spotlight",
+          "elementId": "n4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n4_sp2",
+          "text": "同时要文明上网：不辱骂他人，不传播谣言，不随便转发未经证实的消息，尊重别人的隐私。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n4_sp2.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n4_sp2.wav"
+        },
+        {
+          "id": "n4_hl3",
+          "type": "spotlight",
+          "elementId": "n4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "n4_sp3",
+          "text": "把安全口诀一起读一遍：个人信息不外传，陌生链接不乱点；天上馅饼不轻信，遇到问题找家长。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n4_sp3.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-netsafety-n4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "n4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">安全上网五个好习惯</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">做聪明的数字小公民，从好习惯开始</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🛡️ 五个好习惯</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">① 密码要复杂，不告诉别人。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">② 不点陌生链接，不扫来历不明的二维码。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">③ 不信“免费送”，不私自充值转账。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">④ 遇到欺凌和不良信息，截图保存并告诉家长老师。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">⑤ 控制上网时间，注意保护眼睛。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚖️ 文明上网</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">不辱骂他人，不传播谣言。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">不随意转发未经证实的消息。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">尊重他人隐私，不随便发别人的照片。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：个人信息不外传，陌生链接不乱点；天上馅饼不轻信，遇到问题找家长。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 如果已经受骗：立即告诉家长，保存聊天记录和转账截图，必要时拨打 110 报警。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-netsafety",
+      "createdAt": 1797822797844,
+      "outlineId": "o4",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6civic-netsafety-n5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：4 道题检验一下",
+      "actions": [
+        {
+          "id": "n5_sp1",
+          "text": "接下来做 4 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n5_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "n5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "马上发给他",
+                "value": "A"
+              },
+              {
+                "label": "拒绝并告诉家长",
+                "value": "B"
+              },
+              {
+                "label": "先发一半试试",
+                "value": "C"
+              },
+              {
+                "label": "和他讨价还价",
+                "value": "D"
+              }
+            ],
+            "analysis": "验证码是重要的安全凭证，任何人索要都不能给，要立刻拒绝并告诉家长。",
+            "question": "陌生网友在游戏里说“免费送你限定皮肤，只要把爸爸手机收到的验证码发给我”，你应该怎么做？",
+            "hasAnswer": true
+          },
+          {
+            "id": "n5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "喜欢的颜色",
+                "value": "A"
+              },
+              {
+                "label": "家庭住址和学校班级",
+                "value": "B"
+              },
+              {
+                "label": "喜欢的动画片",
+                "value": "C"
+              },
+              {
+                "label": "今天的天气",
+                "value": "D"
+              }
+            ],
+            "analysis": "家庭住址和学校班级属于敏感个人信息，随便公开可能带来安全风险。",
+            "question": "下面哪一项属于不应该随便发到网上的个人信息？",
+            "hasAnswer": true
+          },
+          {
+            "id": "n5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "真的中奖",
+                "value": "A"
+              },
+              {
+                "label": "网络诈骗",
+                "value": "B"
+              },
+              {
+                "label": "商场活动",
+                "value": "C"
+              },
+              {
+                "label": "银行通知",
+                "value": "D"
+              }
+            ],
+            "analysis": "正规中奖不会要求先交手续费或税费，这是典型的网络诈骗套路。",
+            "question": "“恭喜你中奖了，先交 50 元手续费就能领取手机”，这最可能是什么？",
+            "hasAnswer": true
+          },
+          {
+            "id": "n5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "跟着一起骂",
+                "value": "A"
+              },
+              {
+                "label": "截图保存并告诉老师或家长",
+                "value": "B"
+              },
+              {
+                "label": "转发给更多人看",
+                "value": "C"
+              },
+              {
+                "label": "假装没看见，什么都不做",
+                "value": "D"
+              }
+            ],
+            "analysis": "不参与、不传播，保存证据并告诉老师或家长，才能既保护同学也保护自己。",
+            "question": "在网上看到有人辱骂同学，正确的做法是什么？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6civic-netsafety",
+      "createdAt": 1797822797844,
+      "outlineId": "o5",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6civic-netsafety-n6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：安全上网四句话",
+      "actions": [
+        {
+          "id": "n6_sp1",
+          "text": "今天我们认识了敏感个人信息，学会了识别常见网络骗局，还记住了三不原则和安全上网口诀。希望大家都能做聪明的数字小公民。课后把口诀讲给家人听，我们下节课见！",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-netsafety/audio/n6_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-netsafety/audio/n6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-netsafety-n6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "n6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：安全上网四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">把口诀记牢，也讲给家人听</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "n6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 保护个人信息</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">姓名、住址、学校、身份证号、验证码不乱给。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 三不原则</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">不轻信、不透露、不转账。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 安全习惯</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">密码复杂、不点陌生链接、不私自充值转账。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 遇到问题</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">告诉家长老师，保存证据，必要时拨打 110。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "n6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：把安全口诀背给爸爸妈妈听，并帮家人检查一个 App 的隐私权限。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-netsafety",
+      "createdAt": 1797822797844,
+      "outlineId": "o6",
+      "updatedAt": 1797822797844
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822797844,
+    "requirement": "六年级道德与法治：上网时怎样保护个人信息、识别网络骗局？用真实情景小故事讲，最后给我 5 条安全口诀。",
+    "generationComplete": true
+  }
+}

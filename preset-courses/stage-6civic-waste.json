@@ -1,0 +1,1371 @@
+{
+  "stage": {
+    "id": "stage-6civic-waste",
+    "name": "垃圾分类与环保：给垃圾找对家",
+    "agentIds": [
+      "gen-stage-6civic-waste-teacher",
+      "gen-stage-6civic-waste-s1",
+      "gen-stage-6civic-waste-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级综合实践：垃圾分类的意义、四大类分法、易错点与家庭一周环保挑战，配 4 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6civic-waste-teacher",
+        "name": "李老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级综合实践的李老师，说话亲切有感染力，喜欢布置家庭小任务，带动全家参与。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6civic-waste-s1",
+        "name": "小雨",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，环保意识强，在家会主动提醒家人分类。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6civic-waste-s2",
+        "name": "小凯",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，对垃圾分类有些分不清，经常把纸巾当成可回收物。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6civic-waste-g1",
+      "type": "slide",
+      "order": 1,
+      "title": "垃圾分类与环保：给垃圾找对家",
+      "actions": [
+        {
+          "id": "g1_a1",
+          "type": "spotlight",
+          "elementId": "g1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g1_s1",
+          "text": "同学们好，我是李老师。我们每天都会产生很多垃圾，它们最后去了哪里？其实，很多垃圾只是放错了地方的资源。今天我们就来学习垃圾分类，并且带动家人一起行动起来。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g1_s1.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-waste-g1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "g1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 181 0 Q 196 0 196 15 L 196 15 Q 196 30 181 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 综合实践</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 196,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                196,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">垃圾分类与环保：给垃圾找对家</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">绿色生活 · 垃圾分类四大类与家庭环保行动</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🌍 明白为什么</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道垃圾分类的好处和不分类的后果</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🗑️ 学会怎么分</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">认清四大类，能正确分类常见垃圾</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🌱 行动起来</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">设计并完成一个家庭环保小挑战</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 先想一想：你家里一天会产生哪些垃圾？</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，一起给垃圾找对家！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-waste",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6civic-waste-g2",
+      "type": "slide",
+      "order": 2,
+      "title": "为什么要垃圾分类？",
+      "actions": [
+        {
+          "id": "g2_hl1",
+          "type": "spotlight",
+          "elementId": "g2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g2_sp1",
+          "text": "如果垃圾不分类，会占用大量土地、污染土壤和水源，混合焚烧还会产生有害气体，很多可回收的资源也被浪费了。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g2_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g2_sp1.wav"
+        },
+        {
+          "id": "g2_hl2",
+          "type": "spotlight",
+          "elementId": "g2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g2_sp2",
+          "text": "垃圾分类能减少污染、节约资源，还能变废为宝：厨余垃圾可以堆肥，有害垃圾集中处理，可回收物重新利用。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g2_sp2.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g2_sp2.wav"
+        },
+        {
+          "id": "g2_hl3",
+          "type": "spotlight",
+          "elementId": "g2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g2_sp3",
+          "text": "垃圾分类，从我做起，从每个家庭做起。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g2_sp3.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-waste-g2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "g2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 106 0 Q 121 0 121 15 L 121 15 Q 121 30 106 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">为什么分类</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 121,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                121,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">为什么要垃圾分类？</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">垃圾是放错地方的资源</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌍 不分类的后果</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">占用大量土地，污染土壤和水源。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">焚烧混合垃圾会产生有害气体。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">可回收资源被白白浪费。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">♻️ 分类的好处</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">减少污染，保护环境。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">节约资源：废纸、塑料、金属可以再利用。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">变废为宝：厨余垃圾可以堆肥，有害垃圾集中处理。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">垃圾分类，从我做起，从每个家庭做起。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 我国许多城市实行生活垃圾四分类：可回收物、有害垃圾、厨余垃圾、其他垃圾。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-waste",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6civic-waste-g3",
+      "type": "slide",
+      "order": 3,
+      "title": "垃圾分类四大类：教你一眼分对",
+      "actions": [
+        {
+          "id": "g3_hl1",
+          "type": "spotlight",
+          "elementId": "g3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g3_sp1",
+          "text": "四大类先看前两类：蓝色是可回收物，比如废纸、塑料瓶、玻璃瓶、旧衣服；红色是有害垃圾，比如废电池、过期药品、水银温度计。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g3_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g3_sp1.wav"
+        },
+        {
+          "id": "g3_hl2",
+          "type": "spotlight",
+          "elementId": "g3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g3_sp2",
+          "text": "绿色是厨余垃圾，比如剩菜剩饭、果皮、菜叶；灰色是其他垃圾，比如用过的纸巾、烟头、陶瓷碎片。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g3_sp2.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g3_sp2.wav"
+        },
+        {
+          "id": "g3_hl3",
+          "type": "spotlight",
+          "elementId": "g3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g3_sp3",
+          "text": "跟我念口诀：能卖钱的蓝桶，有毒有害红桶，会腐烂的绿桶，剩下的是灰桶。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g3_sp3.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-waste-g3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "g3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">怎么分</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">垃圾分类四大类：教你一眼分对</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">看颜色、看标志、看物品</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔵 可回收物（蓝色）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">废纸、纸箱、塑料瓶、玻璃瓶、金属罐、旧衣服。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">关键：干净、干燥、能再利用。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">🔴 有害垃圾（红色）：废电池、废灯管、过期药品、油漆桶、水银温度计。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🟢 厨余垃圾（绿色）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">剩菜剩饭、果皮、菜叶、蛋壳、茶叶渣。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">关键：容易腐烂的厨房垃圾。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">⚫ 其他垃圾（灰色）：用过的纸巾、烟头、陶瓷碎片、一次性餐具、大骨头。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：能卖钱的蓝桶，有毒有害红桶，会腐烂的绿桶，剩下的是灰桶。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 易错：用过的纸巾不是可回收物，要投其他垃圾；大骨头也不属于厨余垃圾。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-waste",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6civic-waste-g4",
+      "type": "slide",
+      "order": 4,
+      "title": "家庭环保小挑战：一周行动计划",
+      "actions": [
+        {
+          "id": "g4_hl1",
+          "type": "spotlight",
+          "elementId": "g4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g4_sp1",
+          "text": "这是一周的挑战清单：周一准备四色垃圾桶，周三记录一天的垃圾试着分对，周五把可回收物整理回收，周日和家人开一次环保小会。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g4_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g4_sp1.wav"
+        },
+        {
+          "id": "g4_hl2",
+          "type": "spotlight",
+          "elementId": "g4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g4_sp2",
+          "text": "还可以做更多：自带水杯和购物袋，双面用纸，旧书旧玩具和同学交换，外出不乱扔垃圾。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g4_sp2.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g4_sp2.wav"
+        },
+        {
+          "id": "g4_hl3",
+          "type": "spotlight",
+          "elementId": "g4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "g4_sp3",
+          "text": "记住：环保不是一个人的大事，而是每个人的小事。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g4_sp3.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-waste-g4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "g4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">行动起来</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">家庭环保小挑战：一周行动计划</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">从小事做起，带动家人一起参与</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📋 一周挑战清单</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">周一：家里准备四个垃圾桶，贴上分类标签。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">周三：记录一天产生的垃圾，试着全部分对。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">周五：把可回收物整理好，投进回收箱。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">周日：和家人开一次“环保小会”，分享收获。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌱 更多环保行动</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">自带水杯和购物袋，少用一次性用品。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">双面用纸，节约用水用电。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">旧玩具、旧书和同学交换或捐赠。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">外出不乱扔垃圾，看到垃圾顺手捡起。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">环保不是一个人的大事，而是每个人的小事。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 用表格记下每天分类的垃圾种类和数量，一周后看看有什么变化。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-waste",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6civic-waste-g5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：4 道题检验一下",
+      "actions": [
+        {
+          "id": "g5_sp1",
+          "text": "接下来做 4 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g5_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "g5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "用过的纸巾",
+                "value": "A"
+              },
+              {
+                "label": "塑料饮料瓶",
+                "value": "B"
+              },
+              {
+                "label": "剩菜剩饭",
+                "value": "C"
+              },
+              {
+                "label": "废电池",
+                "value": "D"
+              }
+            ],
+            "analysis": "塑料饮料瓶干净、可再利用，属于可回收物；纸巾属其他垃圾，剩饭属厨余垃圾，废电池属有害垃圾。",
+            "question": "下面哪一项属于可回收物？",
+            "hasAnswer": true
+          },
+          {
+            "id": "g5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "可回收物",
+                "value": "A"
+              },
+              {
+                "label": "有害垃圾",
+                "value": "B"
+              },
+              {
+                "label": "厨余垃圾",
+                "value": "C"
+              },
+              {
+                "label": "其他垃圾",
+                "value": "D"
+              }
+            ],
+            "analysis": "过期药品含有害成分，属于有害垃圾，应投放到红色垃圾桶。",
+            "question": "过期药品应该投放到哪个垃圾桶？",
+            "hasAnswer": true
+          },
+          {
+            "id": "g5_q3",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "果皮和菜叶",
+                "value": "A"
+              },
+              {
+                "label": "陶瓷碎片",
+                "value": "B"
+              },
+              {
+                "label": "烟头",
+                "value": "C"
+              },
+              {
+                "label": "塑料瓶",
+                "value": "D"
+              }
+            ],
+            "analysis": "果皮和菜叶容易腐烂，属于厨余垃圾；陶瓷碎片和烟头属其他垃圾，塑料瓶属可回收物。",
+            "question": "下面哪一项属于厨余垃圾？",
+            "hasAnswer": true
+          },
+          {
+            "id": "g5_q4",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "出门自带水杯和购物袋",
+                "value": "A"
+              },
+              {
+                "label": "用完纸巾随手扔在地上",
+                "value": "B"
+              },
+              {
+                "label": "把废电池和剩饭混在一起扔",
+                "value": "C"
+              },
+              {
+                "label": "纸张只用一面就丢掉",
+                "value": "D"
+              }
+            ],
+            "analysis": "自带水杯和购物袋能减少一次性用品，其他做法都会污染环境或浪费资源。",
+            "question": "下面哪种做法有利于环保？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6civic-waste",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6civic-waste-g6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：垃圾分类四句话",
+      "actions": [
+        {
+          "id": "g6_sp1",
+          "text": "今天我们知道了为什么要垃圾分类，学会了四大类的分法，还制定了家庭一周挑战计划。希望大家回家后带动爸爸妈妈一起分类，让我们的环境更美好。下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6civic-waste/audio/g6_sp1.wav",
+          "audioUrl": "/courses/stage-6civic-waste/audio/g6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6civic-waste-g6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "g6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：垃圾分类四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">分对垃圾，带动家人，一起保护环境</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "g6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 四大类</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">可回收物、有害垃圾、厨余垃圾、其他垃圾。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 分类口诀</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">能卖钱的蓝桶，有毒有害红桶，会腐烂的绿桶，剩下的是灰桶。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 易错点</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">用过的纸巾、大骨头都属于其他垃圾。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 家庭行动</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">四色垃圾桶、自带杯袋、双面用纸、旧物交换。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "g6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：和家人一起完成“一周垃圾分类挑战”，记录你的分类成果。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6civic-waste",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级综合实践：垃圾分类的四大类怎么分？用家里常见垃圾举例，设计一个家庭环保小挑战。",
+    "generationComplete": true
+  }
+}

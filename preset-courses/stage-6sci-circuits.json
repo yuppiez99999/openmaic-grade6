@@ -1,0 +1,1371 @@
+{
+  "stage": {
+    "id": "stage-6sci-circuits",
+    "name": "简单电路：点亮小灯泡的秘密",
+    "agentIds": [
+      "gen-stage-6sci-circuits-teacher",
+      "gen-stage-6sci-circuits-s1",
+      "gen-stage-6sci-circuits-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级科学：电路组成、通路断路短路、串联与并联、导体绝缘体与安全用电，配 4 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6sci-circuits-teacher",
+        "name": "陈老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级科学的陈老师，讲电路时喜欢让学生先猜再验证，反复强调安全用电。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6sci-circuits-s1",
+        "name": "小星",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，动手能力强，但对短路很害怕，总爱问为什么。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6sci-circuits-s2",
+        "name": "阿宇",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，喜欢抢答，有时会把串联和并联的特点记混。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6sci-circuits-u1",
+      "type": "slide",
+      "order": 1,
+      "title": "简单电路：点亮小灯泡的秘密",
+      "actions": [
+        {
+          "id": "u1_a1",
+          "type": "spotlight",
+          "elementId": "u1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u1_s1",
+          "text": "同学们好，我是陈老师。家里的电灯一按开关就亮，这是为什么呢？今天我们就用电池和小灯泡，认识简单电路，还要学习非常重要的安全用电知识。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u1_s1.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-circuits-u1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "u1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 科学</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">简单电路：点亮小灯泡的秘密</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">电与磁 · 电路组成、串联与并联、安全用电</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔋 电路组成</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道电源、导线、用电器、开关的作用</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">💡 通路与断路</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">理解通路、断路和短路的区别</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔗 串联与并联</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">分清两种连接方式，掌握安全用电</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 注意：实验要在老师或家长指导下进行，不要用家里插座做实验。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，一起点亮小灯泡！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-circuits",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-circuits-u2",
+      "type": "slide",
+      "order": 2,
+      "title": "一个简单电路由什么组成？",
+      "actions": [
+        {
+          "id": "u2_hl1",
+          "type": "spotlight",
+          "elementId": "u2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u2_sp1",
+          "text": "一个简单电路有四个部分：电源提供电能，导线负责连接，用电器消耗电能，开关控制通断。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u2_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u2_sp1.wav"
+        },
+        {
+          "id": "u2_hl2",
+          "type": "spotlight",
+          "elementId": "u2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u2_sp2",
+          "text": "电路有三种状态：处处连通是通路，灯泡发光；某处断开是断路，灯泡不亮；导线直接连接电源两极是短路，电流很大，会烧坏电池甚至引起危险。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u2_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u2_sp2.wav"
+        },
+        {
+          "id": "u2_hl3",
+          "type": "spotlight",
+          "elementId": "u2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u2_sp3",
+          "text": "所以点亮小灯泡的关键是：形成闭合回路，让电流通过灯丝。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u2_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-circuits-u2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "u2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">一个简单电路由什么组成？</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">电源、导线、用电器、开关，缺一不可</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔋 四个组成部分</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">电源：提供电能，如电池。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">导线：连接各元件，让电流通过。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">用电器：消耗电能，如小灯泡。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">开关：控制电路的通断。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">💡 通路、断路、短路</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">通路：电路处处连通，灯泡发光。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">断路：某处断开，灯泡不亮。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">短路：导线直接连接电源两极，电流很大，会烧坏电池，必须避免。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">点亮小灯泡的条件：形成闭合回路，电流通过灯丝。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 电流从电池正极出发，经过导线、开关、灯泡，再回到负极。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-circuits",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-circuits-u3",
+      "type": "slide",
+      "order": 3,
+      "title": "串联和并联：两种不同的连接方式",
+      "actions": [
+        {
+          "id": "u3_hl1",
+          "type": "spotlight",
+          "elementId": "u3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u3_sp1",
+          "text": "串联是把用电器逐个顺次连接，电流只有一条路。一个灯泡坏了，另一个也不亮。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u3_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u3_sp1.wav"
+        },
+        {
+          "id": "u3_hl2",
+          "type": "spotlight",
+          "elementId": "u3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u3_sp2",
+          "text": "并联是把用电器并列连接，电流有多条路。一个灯泡坏了，另一个还能亮。家里的电灯和电视大多是并联的。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u3_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u3_sp2.wav"
+        },
+        {
+          "id": "u3_hl3",
+          "type": "spotlight",
+          "elementId": "u3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u3_sp3",
+          "text": "记住口诀：串联一条路，一处断全不亮；并联多条路，各走各的互不影响。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u3_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-circuits-u3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "u3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">串联和并联：两种不同的连接方式</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">用两节电池、两个小灯泡来比较</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔗 串联</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">把用电器逐个顺次连接起来。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">电流只有一条路径。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">一个灯泡坏了，另一个也不亮。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">开关控制整个电路，例如一串小彩灯。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌿 并联</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">把用电器并列连接在电路的两点之间。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">电流有多条路径。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">一个灯泡坏了，另一个还能亮。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">干路开关控制整个电路，支路开关只控制所在支路，如家里的电灯。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：串联一条路，一处断全不亮；并联多条路，各走各的互不影响。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 家里的用电器大多是并联的，这样每个电器都能独立工作、独立开关。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-circuits",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-circuits-u4",
+      "type": "slide",
+      "order": 4,
+      "title": "导体、绝缘体与安全用电",
+      "actions": [
+        {
+          "id": "u4_hl1",
+          "type": "spotlight",
+          "elementId": "u4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u4_sp1",
+          "text": "容易导电的物体叫导体，比如金属、人体、大地和盐水；不容易导电的叫绝缘体，比如橡胶、塑料和干木头。导线里面是铜丝，外面包着塑料皮。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u4_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u4_sp1.wav"
+        },
+        {
+          "id": "u4_hl2",
+          "type": "spotlight",
+          "elementId": "u4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u4_sp2",
+          "text": "安全用电要记住：不用湿手碰开关和插头，不把金属插进插座；发现有人触电，先切断电源或用绝缘物挑开电线，不能直接用手拉。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u4_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u4_sp2.wav"
+        },
+        {
+          "id": "u4_hl3",
+          "type": "spotlight",
+          "elementId": "u4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "u4_sp3",
+          "text": "请把安全口诀记在心里：湿手不碰电，金属不进插座，遇事先断电。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u4_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-circuits-u4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "u4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">导体、绝缘体与安全用电</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">电很有用，但也要安全使用</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚡ 导体与绝缘体</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">容易导电的叫导体：金属、石墨、人体、大地、盐水。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">不容易导电的叫绝缘体：橡胶、塑料、玻璃、干木头、陶瓷。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">导线里面是铜丝（导体），外面包着塑料皮（绝缘体）。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🛡️ 安全用电</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">不用湿手触摸开关和插头。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">不把金属物品插进插座。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">有人触电：先切断电源或用绝缘物挑开电线，不能直接用手拉。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">实验只用电池，不碰 220V 插座；电器着火先断电。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">安全第一：湿手不碰电，金属不进插座，遇事先断电。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 记住：人体是导体，所以千万不要用手直接接触带电的导线。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-circuits",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-circuits-u5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：4 道题检验一下",
+      "actions": [
+        {
+          "id": "u5_sp1",
+          "text": "接下来做 4 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u5_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "u5_q1",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "电源、导线、用电器、开关",
+                "value": "A"
+              },
+              {
+                "label": "电池、灯泡、插座、电线",
+                "value": "B"
+              },
+              {
+                "label": "水、电、火、气",
+                "value": "C"
+              },
+              {
+                "label": "发电机、电脑、冰箱、电视",
+                "value": "D"
+              }
+            ],
+            "analysis": "简单电路由电源、导线、用电器和开关四部分组成。",
+            "question": "一个简单电路通常由哪四部分组成？",
+            "hasAnswer": true
+          },
+          {
+            "id": "u5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "仍然亮",
+                "value": "A"
+              },
+              {
+                "label": "也不亮",
+                "value": "B"
+              },
+              {
+                "label": "更亮",
+                "value": "C"
+              },
+              {
+                "label": "忽明忽暗",
+                "value": "D"
+              }
+            ],
+            "analysis": "串联电路只有一条电流路径，一处断开整个电路就断了，所以另一个也不亮。",
+            "question": "两个小灯泡串联，其中一个坏了，另一个会怎样？",
+            "hasAnswer": true
+          },
+          {
+            "id": "u5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "串联",
+                "value": "A"
+              },
+              {
+                "label": "并联",
+                "value": "B"
+              },
+              {
+                "label": "混联",
+                "value": "C"
+              },
+              {
+                "label": "不连接",
+                "value": "D"
+              }
+            ],
+            "analysis": "并联时各用电器独立工作、互不影响，所以家里的用电器大多是并联的。",
+            "question": "家里的电灯和电视通常是怎样连接的？",
+            "hasAnswer": true
+          },
+          {
+            "id": "u5_q4",
+            "type": "single",
+            "answer": [
+              "C"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "用湿手拔插头",
+                "value": "A"
+              },
+              {
+                "label": "把铁丝插进插座",
+                "value": "B"
+              },
+              {
+                "label": "发现有人触电先切断电源",
+                "value": "C"
+              },
+              {
+                "label": "用湿布擦亮着的灯泡",
+                "value": "D"
+              }
+            ],
+            "analysis": "发现有人触电，首先要切断电源或用绝缘物挑开电线；其他做法都容易触电。",
+            "question": "下面哪种做法是安全的？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6sci-circuits",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-circuits-u6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：简单电路四句话",
+      "actions": [
+        {
+          "id": "u6_sp1",
+          "text": "今天我们认识了电路的四个组成部分，知道了通路、断路和短路，还分清了串联和并联，最重要的是记住了安全用电。课后请在家长陪同下动手搭一个简单电路，我们下节课见！",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-circuits/audio/u6_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-circuits/audio/u6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-circuits-u6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "u6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：简单电路四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">会认电路，会分串并联，牢记安全用电</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "u6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 电路组成</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">电源、导线、用电器、开关，形成闭合回路。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 三种状态</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">通路灯亮，断路不亮，短路危险要避免。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 串联与并联</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">串联一条路，一处断全不亮；并联多条路，互不影响。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 安全用电</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">湿手不碰电，金属不进插座，遇事先断电。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "u6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：在家长陪同下用电池、导线和小灯泡搭一个简单电路，并画出电路图。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-circuits",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级科学：什么是简单电路？串联和并联有什么区别？用台灯和家里灯泡举例，提醒我安全用电。",
+    "generationComplete": true
+  }
+}

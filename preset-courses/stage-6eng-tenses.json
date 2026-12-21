@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6eng-tenses",
+    "name": "一般现在时 vs 一般过去时",
+    "agentIds": [
+      "gen-stage-6eng-tenses-teacher",
+      "gen-stage-6eng-tenses-s1",
+      "gen-stage-6eng-tenses-s2"
+    ],
+    "createdAt": 1797822540262,
+    "updatedAt": 1797822540262,
+    "description": "六年级英语：一般现在时与一般过去时的句型、动词变化、时间标志词对比与常见错误，配 5 道课堂练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6eng-tenses-teacher",
+        "name": "林老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级英语的林老师，发音清楚，爱用一天的生活举例，鼓励学生大胆开口说。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6eng-tenses-s1",
+        "name": "朵朵",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，英语基础不错但容易忘记第三人称单数，愿意跟着老师朗读。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6eng-tenses-s2",
+        "name": "小航",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，爱用英语造句，有时会把不规则动词记混，喜欢抢答。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6eng-tenses-e1",
+      "type": "slide",
+      "order": 1,
+      "title": "一般现在时 vs 一般过去时",
+      "actions": [
+        {
+          "id": "e1_a1",
+          "type": "spotlight",
+          "elementId": "e1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e1_s1",
+          "text": "Hello，同学们好，我是林老师。今天我们用一天的生活，把一般现在时和一般过去时一次弄明白。只要抓住时间标志词，动词的变化就有规律可循。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e1_s1.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-tenses-e1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "e1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 英语</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">一般现在时 vs 一般过去时</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">时态对比与运用 · 用一天的生活学会两个时态</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🌞 一般现在时</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">说习惯、事实和经常发生的事</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🕰️ 一般过去时</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">说过去某个时间发生的事</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔑 会区分会运用</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">看时间标志词，正确变化动词</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 跟着林老师，用一天的生活学会两个时态。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始今天的英语课！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-tenses",
+      "createdAt": 1797822540262,
+      "outlineId": "o1",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6eng-tenses-e2",
+      "type": "slide",
+      "order": 2,
+      "title": "一般现在时：习惯、事实和经常发生的事",
+      "actions": [
+        {
+          "id": "e2_hl1",
+          "type": "spotlight",
+          "elementId": "e2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e2_sp1",
+          "text": "一般现在时表示习惯、事实或者经常发生的事。主语是 I、you、we、they 时，动词用原形，比如 I play football every day.",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e2_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e2_sp1.wav"
+        },
+        {
+          "id": "e2_hl2",
+          "type": "spotlight",
+          "elementId": "e2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e2_sp2",
+          "text": "主语是 he、she、it 或单个人名时，动词要用第三人称单数形式，一般加 s 或 es。比如 He plays football every day.",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e2_sp2.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e2_sp2.wav"
+        },
+        {
+          "id": "e2_hl3",
+          "type": "spotlight",
+          "elementId": "e2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e2_sp3",
+          "text": "看到 every day、usually、often、always 这些词，就要想到一般现在时。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e2_sp3.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-tenses-e2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "e2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">时态一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">一般现在时：习惯、事实和经常发生的事</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">常和 every day、usually、often、always 连用</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">✅ 句型结构</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">主语 + 动词原形 / 动词三单形式。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">I play football every day.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">He plays football every day.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔑 第三人称单数</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">主语是 he / she / it 或单个人名时，动词要变化。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">一般加 -s：play → plays</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">以 s、x、ch、sh、o 结尾加 -es：go → goes，watch → watches</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">辅音字母 + y 结尾，变 y 为 i 加 -es：study → studies</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">时间标志词：every day, usually, often, always, sometimes.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 例句：She usually reads books in the evening. 她通常晚上读书。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-tenses",
+      "createdAt": 1797822540262,
+      "outlineId": "o2",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6eng-tenses-e3",
+      "type": "slide",
+      "order": 3,
+      "title": "一般过去时：过去某个时间发生的事",
+      "actions": [
+        {
+          "id": "e3_hl1",
+          "type": "spotlight",
+          "elementId": "e3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e3_sp1",
+          "text": "一般过去时表示过去某个时间发生的事。规则动词直接在词尾加 ed，比如 play 变成 played，watch 变成 watched。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e3_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e3_sp1.wav"
+        },
+        {
+          "id": "e3_hl2",
+          "type": "spotlight",
+          "elementId": "e3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e3_sp2",
+          "text": "还有一些动词是不规则变化，需要单独记住，比如 go 变成 went，do 变成 did，see 变成 saw，am 和 is 变成 was，are 变成 were。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e3_sp2.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e3_sp2.wav"
+        },
+        {
+          "id": "e3_hl3",
+          "type": "spotlight",
+          "elementId": "e3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e3_sp3",
+          "text": "看到 yesterday、last week、two days ago 这些词，就要用一般过去时。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e3_sp3.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-tenses-e3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "e3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">时态二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">一般过去时：过去某个时间发生的事</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">常和 yesterday、last week、two days ago 连用</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📝 规则变化</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">动词词尾加 -ed：play → played，watch → watched</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">以 e 结尾只加 -d：like → liked</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">辅音字母 + y 结尾，变 y 为 i 加 -ed：study → studied</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⭐ 不规则变化</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">go → went，do → did，see → saw</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">have → had，eat → ate，get → got</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">am / is → was，are → were</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">时间标志词：yesterday, last night, last week, two days ago, in 2020.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 例句：I visited my grandparents last weekend. 上周末我看望了祖父母。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-tenses",
+      "createdAt": 1797822540262,
+      "outlineId": "o3",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6eng-tenses-e4",
+      "type": "slide",
+      "order": 4,
+      "title": "一表看懂两个时态的区别",
+      "actions": [
+        {
+          "id": "e4_hl1",
+          "type": "spotlight",
+          "elementId": "e4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e4_sp1",
+          "text": "对比看这两组句子：every Saturday 是习惯，用一般现在时 play；last Saturday 是过去，用一般过去时 played。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e4_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e4_sp1.wav"
+        },
+        {
+          "id": "e4_hl2",
+          "type": "spotlight",
+          "elementId": "e4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e4_sp2",
+          "text": "再看两个常见错误。He 后面的动词要加 es，go 变成 goes；yesterday 表示过去，go 要变成 went。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e4_sp2.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e4_sp2.wav"
+        },
+        {
+          "id": "e4_hl3",
+          "type": "spotlight",
+          "elementId": "e4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "e4_sp3",
+          "text": "跟我读口诀：习惯事实用现在，过去事情用过去；三单别忘加 s，过去动词要变形。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e4_sp3.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-tenses-e4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "e4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">对比运用</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">一表看懂两个时态的区别</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">看时间，选时态；看时态，变动词</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚖️ 现在时 vs 过去时</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">I play basketball every Saturday.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">I played basketball last Saturday.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">She goes to school by bike every day.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">She went to school by bus yesterday.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚠️ 常见错误提醒</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">❌ He go to school every day.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">✅ He goes to school every day.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">❌ I go to the park yesterday.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">✅ I went to the park yesterday.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：习惯事实用现在，过去事情用过去；三单别忘加 s，过去动词要变形。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 问答练习：What do you usually do on weekends? — I usually… / What did you do last weekend? — I…</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-tenses",
+      "createdAt": 1797822540262,
+      "outlineId": "o4",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6eng-tenses-e5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "e5_sp1",
+          "text": "接下来做 5 道小题，先自己想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e5_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "e5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "go",
+                "value": "A"
+              },
+              {
+                "label": "goes",
+                "value": "B"
+              },
+              {
+                "label": "went",
+                "value": "C"
+              },
+              {
+                "label": "going",
+                "value": "D"
+              }
+            ],
+            "analysis": "every day 表示习惯，用一般现在时；主语 My father 是第三人称单数，go 要变成 goes。",
+            "question": "My father ___ to work by car every day.",
+            "hasAnswer": true
+          },
+          {
+            "id": "e5_q2",
+            "type": "single",
+            "answer": [
+              "C"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "do",
+                "value": "A"
+              },
+              {
+                "label": "does",
+                "value": "B"
+              },
+              {
+                "label": "did",
+                "value": "C"
+              },
+              {
+                "label": "doing",
+                "value": "D"
+              }
+            ],
+            "analysis": "yesterday evening 表示过去，用一般过去时，do 的过去式是 did。",
+            "question": "I ___ my homework yesterday evening.",
+            "hasAnswer": true
+          },
+          {
+            "id": "e5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "read",
+                "value": "A"
+              },
+              {
+                "label": "reads",
+                "value": "B"
+              },
+              {
+                "label": "reading",
+                "value": "C"
+              },
+              {
+                "label": "readed",
+                "value": "D"
+              }
+            ],
+            "analysis": "often 表示经常，用一般现在时；主语 She 是第三人称单数，read 加 -s 变成 reads。",
+            "question": "She often ___ books after dinner.",
+            "hasAnswer": true
+          },
+          {
+            "id": "e5_q4",
+            "type": "single",
+            "answer": [
+              "C"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "see",
+                "value": "A"
+              },
+              {
+                "label": "sees",
+                "value": "B"
+              },
+              {
+                "label": "saw",
+                "value": "C"
+              },
+              {
+                "label": "seeing",
+                "value": "D"
+              }
+            ],
+            "analysis": "last Sunday 表示过去，用一般过去时，see 的过去式是 saw。",
+            "question": "They ___ a film last Sunday.",
+            "hasAnswer": true
+          },
+          {
+            "id": "e5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "She go to school yesterday.",
+                "value": "A"
+              },
+              {
+                "label": "He plays football every day.",
+                "value": "B"
+              },
+              {
+                "label": "I watched TV every day.",
+                "value": "C"
+              },
+              {
+                "label": "They was happy last night.",
+                "value": "D"
+              }
+            ],
+            "analysis": "A 中 yesterday 要用 went；C 中 every day 要用 watch；D 中 They 后面要用 were；只有 B 正确。",
+            "question": "Which sentence is correct?",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6eng-tenses",
+      "createdAt": 1797822540262,
+      "outlineId": "o5",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6eng-tenses-e6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：看时间，定动词",
+      "actions": [
+        {
+          "id": "e6_sp1",
+          "text": "今天我们用一天的生活区分了一般现在时和一般过去时。记住看时间标志词选时态，主语是三单别忘了加 s，过去的事情动词要变形。课后试着写三句话说说你的上周末吧，See you next time!",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-tenses/audio/e6_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-tenses/audio/e6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-tenses-e6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "e6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：看时间，定动词</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">记住这四点，两个时态就不会混</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "e6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 一般现在时</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">表示习惯、事实；主语三单时动词加 -s / -es。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 一般过去时</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">表示过去的事；规则动词加 -ed，不规则动词要记牢。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 时间标志词</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">every day / usually / often ↔ yesterday / last week / ago。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 小口诀</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">习惯事实用现在，过去事情用过去；三单别忘加 s，过去动词要变形。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "e6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：用英语写 3 句话介绍你上周末做了什么，再写 1 句你每天的习惯。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-tenses",
+      "createdAt": 1797822540262,
+      "outlineId": "o6",
+      "updatedAt": 1797822540262
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797822540262,
+    "updatedAt": 1797822540262,
+    "requirement": "六年级英语：一般现在时和一般过去时怎么用",
+    "generationComplete": true
+  }
+}

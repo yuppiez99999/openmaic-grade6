@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6math-circle",
+    "name": "圆的周长与面积：从自行车轮子说起",
+    "agentIds": [
+      "gen-stage-6math-circle-teacher",
+      "gen-stage-6math-circle-s1",
+      "gen-stage-6math-circle-s2"
+    ],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822797844,
+    "description": "六年级数学：圆的认识、半径与直径、圆周率、圆的周长与面积公式及易错提醒，配 5 道计算练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6math-circle-teacher",
+        "name": "王老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级数学的王老师，爱用自行车轮子、圆形花坛举例，每道题都提醒先写公式再代入。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6math-circle-s1",
+        "name": "小满",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，公式记得牢，但有时会把直径当成半径代入，愿意听老师提醒。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6math-circle-s2",
+        "name": "阿哲",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，计算快，喜欢抢答，偶尔会把 3 的平方算成 6。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6math-circle-r1",
+      "type": "slide",
+      "order": 1,
+      "title": "圆的周长与面积：从自行车轮子说起",
+      "actions": [
+        {
+          "id": "r1_a1",
+          "type": "spotlight",
+          "elementId": "r1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r1_s1",
+          "text": "同学们好，我是王老师。自行车轮子转一圈能走多远？圆形花坛有多大？这些问题的答案都藏在圆的周长和面积公式里。今天我们就从轮子说起，把它们学明白。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r1_s1.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-circle-r1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "r1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 数学</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">圆的周长与面积：从自行车轮子说起</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">第五单元 · 圆的认识、周长与面积</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">⭕ 认识圆</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道半径、直径和圆周率 π</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🚲 圆的周长</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">会用 C = πd = 2πr 计算</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">📐 圆的面积</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">会用 S = πr² 计算，先平方再乘 π</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 准备好草稿纸，计算时 π 取 3.14。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，出发！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-circle",
+      "createdAt": 1797822797844,
+      "outlineId": "o1",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-circle-r2",
+      "type": "slide",
+      "order": 2,
+      "title": "认识圆：半径、直径和圆周率",
+      "actions": [
+        {
+          "id": "r2_hl1",
+          "type": "spotlight",
+          "elementId": "r2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r2_sp1",
+          "text": "先认识圆。圆心决定圆的位置，半径决定圆的大小。在同一个圆里，直径是半径的 2 倍，所以 d 等于 2r。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r2_sp1.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r2_sp1.wav"
+        },
+        {
+          "id": "r2_hl2",
+          "type": "spotlight",
+          "elementId": "r2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r2_sp2",
+          "text": "任何圆的周长总是它直径的 3 倍多一些，这个固定的倍数叫圆周率，用希腊字母 π 表示，计算时取 3.14。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r2_sp2.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r2_sp2.wav"
+        },
+        {
+          "id": "r2_hl3",
+          "type": "spotlight",
+          "elementId": "r2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r2_sp3",
+          "text": "记住关系式：d 等于 2r，r 等于 d 除以 2。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r2_sp3.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-circle-r2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "r2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">认识圆：半径、直径和圆周率</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">圆心决定圆的位置，半径决定圆的大小</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⭕ 半径与直径</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">圆心用字母 O 表示，半径用 r，直径用 d。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">同一个圆里，d = 2r，r = d ÷ 2。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">同一个圆里所有半径都相等，所有直径也都相等。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔢 圆周率 π</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">圆的周长总是直径的 3 倍多一些。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">这个固定的倍数叫圆周率，用 π 表示。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">计算时通常取 π ≈ 3.14。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">d = 2r，r = d ÷ 2。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 用圆规画圆时，针尖所在的点是圆心，两脚间的距离就是半径。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-circle",
+      "createdAt": 1797822797844,
+      "outlineId": "o2",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-circle-r3",
+      "type": "slide",
+      "order": 3,
+      "title": "圆的周长：C = πd = 2πr",
+      "actions": [
+        {
+          "id": "r3_hl1",
+          "type": "spotlight",
+          "elementId": "r3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r3_sp1",
+          "text": "车轮转一圈前进的距离，就是这个圆的周长。直径 0.7 米的车轮，周长是 3.14 乘 0.7，等于 2.198 米。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r3_sp1.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r3_sp1.wav"
+        },
+        {
+          "id": "r3_hl2",
+          "type": "spotlight",
+          "elementId": "r3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r3_sp2",
+          "text": "周长公式有两个：C 等于 πd，也等于 2πr。反过来，已知周长求直径，就用周长除以 π。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r3_sp2.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r3_sp2.wav"
+        },
+        {
+          "id": "r3_hl3",
+          "type": "spotlight",
+          "elementId": "r3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r3_sp3",
+          "text": "跟我念口诀：周长等于 π 乘直径，也等于 2π 乘半径。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r3_sp3.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-circle-r3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "r3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">圆的周长：C = πd = 2πr</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">周长是围成圆一周的长度</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🚲 自行车轮子</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">车轮直径是 0.7 米，转一圈前进多少米？</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">C = πd = 3.14 × 0.7 = 2.198（米）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">所以车轮转一圈大约前进 2.198 米。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📏 公式与变式</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">已知直径：C = πd</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">已知半径：C = 2πr</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">已知周长求直径：d = C ÷ π；求半径：r = C ÷ π ÷ 2</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：周长等于 π 乘直径，也等于 2π 乘半径。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 易错：半圆的周长 = 圆周长的一半 + 一条直径，别漏掉直径！</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-circle",
+      "createdAt": 1797822797844,
+      "outlineId": "o3",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-circle-r4",
+      "type": "slide",
+      "order": 4,
+      "title": "圆的面积：S = πr²",
+      "actions": [
+        {
+          "id": "r4_hl1",
+          "type": "spotlight",
+          "elementId": "r4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r4_sp1",
+          "text": "把圆平均分成很多份，可以拼成一个近似的长方形。长方形的长是圆周长的一半，也就是 πr，宽是半径 r。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r4_sp1.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r4_sp1.wav"
+        },
+        {
+          "id": "r4_hl2",
+          "type": "spotlight",
+          "elementId": "r4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r4_sp2",
+          "text": "所以圆的面积等于 πr 乘 r，也就是 πr 的平方。半径 3 厘米的圆，面积是 3.14 乘 9，等于 28.26 平方厘米。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r4_sp2.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r4_sp2.wav"
+        },
+        {
+          "id": "r4_hl3",
+          "type": "spotlight",
+          "elementId": "r4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "r4_sp3",
+          "text": "记住口诀：面积等于 π 乘半径的平方，先平方再乘 π。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r4_sp3.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-circle-r4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "r4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">圆的面积：S = πr²</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">把圆平均分成若干份，可以拼成一个近似的长方形</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧩 推导思路</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">把圆平均分成很多份，拼成近似长方形。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">长方形的长 ≈ 圆周长的一半 = πr，宽 = 半径 r。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">面积 = 长 × 宽 = πr × r = πr²。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📐 公式与例题</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">S = πr²，先算半径的平方，再乘 π。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">半径 3 厘米的圆：S = 3.14 × 3² = 3.14 × 9 = 28.26（平方厘米）。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">已知直径求面积：先求 r = d ÷ 2，再用公式。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：面积等于 π 乘半径的平方，先平方再乘 π。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 易错：3² 表示 3 × 3 = 9，不是 3 × 2 = 6；面积单位是平方厘米、平方米。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-circle",
+      "createdAt": 1797822797844,
+      "outlineId": "o4",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-circle-r5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "r5_sp1",
+          "text": "接下来做 5 道小题，先自己算一算，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r5_sp1.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "r5_q1",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "2 倍",
+                "value": "A"
+              },
+              {
+                "label": "3 倍",
+                "value": "B"
+              },
+              {
+                "label": "4 倍",
+                "value": "C"
+              },
+              {
+                "label": "一半",
+                "value": "D"
+              }
+            ],
+            "analysis": "同一个圆里 d = 2r，所以直径是半径的 2 倍。",
+            "question": "同一个圆里，直径是半径的几倍？",
+            "hasAnswer": true
+          },
+          {
+            "id": "r5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "6.28 厘米",
+                "value": "A"
+              },
+              {
+                "label": "12.56 厘米",
+                "value": "B"
+              },
+              {
+                "label": "12.56 平方厘米",
+                "value": "C"
+              },
+              {
+                "label": "4 厘米",
+                "value": "D"
+              }
+            ],
+            "analysis": "C = 2πr = 2 × 3.14 × 2 = 12.56（厘米）。注意周长用长度单位。",
+            "question": "一个圆的半径是 2 厘米，它的周长是多少？（π 取 3.14）",
+            "hasAnswer": true
+          },
+          {
+            "id": "r5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "18.84 平方分米",
+                "value": "A"
+              },
+              {
+                "label": "28.26 平方分米",
+                "value": "B"
+              },
+              {
+                "label": "113.04 平方分米",
+                "value": "C"
+              },
+              {
+                "label": "9 平方分米",
+                "value": "D"
+              }
+            ],
+            "analysis": "先求半径 r = 6 ÷ 2 = 3（分米），再算面积 S = 3.14 × 3² = 28.26（平方分米）。",
+            "question": "一个圆的直径是 6 分米，它的面积是多少？（π 取 3.14）",
+            "hasAnswer": true
+          },
+          {
+            "id": "r5_q4",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "1.57 米",
+                "value": "A"
+              },
+              {
+                "label": "0.785 米",
+                "value": "B"
+              },
+              {
+                "label": "3.14 米",
+                "value": "C"
+              },
+              {
+                "label": "1.57 平方米",
+                "value": "D"
+              }
+            ],
+            "analysis": "滚一圈前进的距离就是周长：C = πd = 3.14 × 0.5 = 1.57（米）。",
+            "question": "自行车车轮的直径是 0.5 米，车轮滚一圈前进多少米？（π 取 3.14）",
+            "hasAnswer": true
+          },
+          {
+            "id": "r5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "2 倍",
+                "value": "A"
+              },
+              {
+                "label": "4 倍",
+                "value": "B"
+              },
+              {
+                "label": "6 倍",
+                "value": "C"
+              },
+              {
+                "label": "不变",
+                "value": "D"
+              }
+            ],
+            "analysis": "S = πr²，半径乘 2 后，r² 变成原来的 2 × 2 = 4 倍，所以面积扩大到原来的 4 倍。",
+            "question": "一个圆的半径扩大到原来的 2 倍，面积扩大到原来的几倍？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6math-circle",
+      "createdAt": 1797822797844,
+      "outlineId": "o5",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6math-circle-r6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：圆的公式四句话",
+      "actions": [
+        {
+          "id": "r6_sp1",
+          "text": "今天我们从自行车轮子出发，学会了圆的周长和面积。记住两个核心公式：周长 C 等于 πd 或 2πr，面积 S 等于 πr 平方。课后量一量家里的圆桌面，动手算一算吧，下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6math-circle/audio/r6_sp1.wav",
+          "audioUrl": "/courses/stage-6math-circle/audio/r6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6math-circle-r6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "r6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：圆的公式四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">这四个公式要记牢，计算时先写公式再代入</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "r6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 半径与直径</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">d = 2r，r = d ÷ 2；同圆中半径都相等。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 圆的周长</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">C = πd = 2πr；半圆周长 = πr + 2r，别漏直径。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 圆的面积</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">S = πr²，先平方再乘 π；已知直径先求半径。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 计算提醒</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">π 取 3.14；周长用长度单位，面积用平方单位。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "r6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：量一量家里圆形物体的直径，算出它的周长和面积。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6math-circle",
+      "createdAt": 1797822797844,
+      "outlineId": "o6",
+      "updatedAt": 1797822797844
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822797844,
+    "requirement": "六年级数学：圆的周长和面积公式是怎么来的？用自行车轮子和圆形花坛举例，带我做练习题。",
+    "generationComplete": true
+  }
+}

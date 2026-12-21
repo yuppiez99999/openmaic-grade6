@@ -1,0 +1,1371 @@
+{
+  "stage": {
+    "id": "stage-6sci-solar-system",
+    "name": "太阳系与四季：地球为什么有春夏秋冬",
+    "agentIds": [
+      "gen-stage-6sci-solar-system-teacher",
+      "gen-stage-6sci-solar-system-s1",
+      "gen-stage-6sci-solar-system-s2"
+    ],
+    "createdAt": 1797822540262,
+    "updatedAt": 1797822540262,
+    "description": "六年级科学：太阳系八大行星、地球的自转与公转、四季形成的原因，配 4 道课堂练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6sci-solar-system-teacher",
+        "name": "陈老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级科学的陈老师，喜欢用比喻把宇宙讲得生动，常提醒学生先观察再下结论。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6sci-solar-system-s1",
+        "name": "小星",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，对星空特别好奇，总爱问为什么，理解了会开心地复述一遍。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6sci-solar-system-s2",
+        "name": "阿宇",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，喜欢抢答，但有时会把自转和公转弄混，愿意听老师纠正。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6sci-solar-system-s1",
+      "type": "slide",
+      "order": 1,
+      "title": "太阳系与四季：地球为什么有春夏秋冬",
+      "actions": [
+        {
+          "id": "s1_a1",
+          "type": "spotlight",
+          "elementId": "s1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s1_s1",
+          "text": "同学们好，我是陈老师。白天有阳光，晚上有星星，一年还有春夏秋冬。今天我们就坐上想象飞船，去太阳系里找找这些现象背后的原因。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s1_s1.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-solar-system-s1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "s1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 科学</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">太阳系与四季：地球为什么有春夏秋冬</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">宇宙与地球 · 太阳系、自转公转与四季成因</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🪐 认识八大行星</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">按离太阳由近到远记住它们的顺序</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔄 自转与公转</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道一天和一年是怎么来的</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🍂 四季的成因</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">明白四季和地轴倾斜、公转的关系</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 抬头看看星空，带着好奇心开始这节课。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，一起去太阳系旅行！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-solar-system",
+      "createdAt": 1797822540262,
+      "outlineId": "o1",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6sci-solar-system-s2",
+      "type": "slide",
+      "order": 2,
+      "title": "太阳系大家庭：八大行星按离太阳由近到远",
+      "actions": [
+        {
+          "id": "s2_hl1",
+          "type": "spotlight",
+          "elementId": "s2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s2_sp1",
+          "text": "离太阳最近的四颗行星是水星、金星、地球和火星，它们个头比较小，表面是岩石。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s2_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s2_sp1.wav"
+        },
+        {
+          "id": "s2_hl2",
+          "type": "spotlight",
+          "elementId": "s2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s2_sp2",
+          "text": "再往外是木星、土星、天王星和海王星，它们都是气态巨行星，其中木星是太阳系里最大的行星。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s2_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s2_sp2.wav"
+        },
+        {
+          "id": "s2_hl3",
+          "type": "spotlight",
+          "elementId": "s2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s2_sp3",
+          "text": "跟我一起念顺序口诀：水金地火木土天海。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s2_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-solar-system-s2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "s2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">太阳系大家庭：八大行星按离太阳由近到远</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">太阳是一颗恒星，八大行星都绕着太阳公转</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🪨 四颗岩石行星</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">水星、金星、地球、火星。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">离太阳近，体积比较小。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">表面主要由岩石构成。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌍 四颗气态巨行星</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">木星、土星、天王星、海王星。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">离太阳远，体积非常巨大。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">主要由气体组成，木星最大。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">顺序口诀：水金地火木土天海。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 冥王星在 2006 年被重新划为矮行星，所以现在太阳系有八大行星，不是九大行星。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-solar-system",
+      "createdAt": 1797822540262,
+      "outlineId": "o2",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6sci-solar-system-s3",
+      "type": "slide",
+      "order": 3,
+      "title": "自转和公转：一天和一年的由来",
+      "actions": [
+        {
+          "id": "s3_hl1",
+          "type": "spotlight",
+          "elementId": "s3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s3_sp1",
+          "text": "地球自己转一圈大约 24 小时，被太阳照到的一面是白天，背光的一面是黑夜，所以有昼夜交替。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s3_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s3_sp1.wav"
+        },
+        {
+          "id": "s3_hl2",
+          "type": "spotlight",
+          "elementId": "s3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s3_sp2",
+          "text": "地球绕太阳转一圈大约 365 天，这就是一年。公转的时候，地轴始终倾斜着，角度大约是 23.5 度。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s3_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s3_sp2.wav"
+        },
+        {
+          "id": "s3_hl3",
+          "type": "spotlight",
+          "elementId": "s3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s3_sp3",
+          "text": "记住：自转带来昼夜交替，公转带来四季变化。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s3_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-solar-system-s3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "s3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">自转和公转：一天和一年的由来</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">地球同时在做两种运动，方向都是自西向东</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔄 自转：产生昼夜</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">地球绕地轴转一圈约 24 小时。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">被太阳照亮的一面是白天，背对太阳的一面是黑夜。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">所以一天有 24 小时。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🛰️ 公转：产生四季</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">地球绕太阳转一圈约 365 天。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">公转一周就是一年。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">公转时地轴始终倾斜，倾斜角度约 23.5°。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">自转 → 昼夜交替；公转 → 四季变化。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 小知识：地球公转时地轴倾斜的方向保持不变，这一点对四季的形成非常关键。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-solar-system",
+      "createdAt": 1797822540262,
+      "outlineId": "o3",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6sci-solar-system-s4",
+      "type": "slide",
+      "order": 4,
+      "title": "四季的秘密：地轴倾斜加上公转",
+      "actions": [
+        {
+          "id": "s4_hl1",
+          "type": "spotlight",
+          "elementId": "s4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s4_sp1",
+          "text": "阳光直射时热量集中，气温就高；阳光斜射时热量分散，气温就低。地轴倾斜让阳光的直射程度不断变化。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s4_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s4_sp1.wav"
+        },
+        {
+          "id": "s4_hl2",
+          "type": "spotlight",
+          "elementId": "s4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s4_sp2",
+          "text": "因为地轴倾斜，南北半球得到的阳光正好相反。我们过夏天的时候，澳大利亚的孩子正在过冬天。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s4_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s4_sp2.wav"
+        },
+        {
+          "id": "s4_hl3",
+          "type": "spotlight",
+          "elementId": "s4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "s4_sp3",
+          "text": "所以四季形成的真正原因是：地轴倾斜着绕太阳公转，让各地得到的太阳热量随季节变化。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s4_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-solar-system-s4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "s4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">四季的秘密：地轴倾斜加上公转</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">四季不是地球离太阳远近造成的</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">☀️ 直射和斜射</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">阳光直射时，热量集中在较小面积上，气温高。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">阳光斜射时，热量分散到更大面积上，气温低。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">地轴倾斜让各地阳光的直射程度随季节变化。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌦️ 南北半球季节相反</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">北半球是夏季时，南半球正是冬季。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">我们放暑假时，澳大利亚的孩子正在过冬。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">同一时刻，南北半球的季节总是相反的。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">关键：地轴倾斜着绕太阳公转，使各地得到的太阳热量随季节变化。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 一年中北半球白昼最长的一天是夏至，大约在 6 月 22 日前后；白昼最短的是冬至，大约在 12 月 22 日前后。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-solar-system",
+      "createdAt": 1797822540262,
+      "outlineId": "o4",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6sci-solar-system-s5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：4 道题检验一下",
+      "actions": [
+        {
+          "id": "s5_sp1",
+          "text": "接下来做 4 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s5_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "s5_q1",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "水星",
+                "value": "A"
+              },
+              {
+                "label": "金星",
+                "value": "B"
+              },
+              {
+                "label": "地球",
+                "value": "C"
+              },
+              {
+                "label": "火星",
+                "value": "D"
+              }
+            ],
+            "analysis": "按离太阳由近到远的顺序是水星、金星、地球、火星……所以最近的是水星。",
+            "question": "离太阳最近的行星是哪一颗？",
+            "hasAnswer": true
+          },
+          {
+            "id": "s5_q2",
+            "type": "single",
+            "answer": [
+              "C"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "一年",
+                "value": "A"
+              },
+              {
+                "label": "一个月",
+                "value": "B"
+              },
+              {
+                "label": "24 小时",
+                "value": "C"
+              },
+              {
+                "label": "12 小时",
+                "value": "D"
+              }
+            ],
+            "analysis": "地球绕地轴自转一周约 24 小时，所以一天大约 24 小时。",
+            "question": "地球自转一周大约需要多长时间？",
+            "hasAnswer": true
+          },
+          {
+            "id": "s5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "地球离太阳有时近有时远",
+                "value": "A"
+              },
+              {
+                "label": "地轴倾斜着绕太阳公转",
+                "value": "B"
+              },
+              {
+                "label": "太阳有时变大有时变小",
+                "value": "C"
+              },
+              {
+                "label": "月球挡住了太阳",
+                "value": "D"
+              }
+            ],
+            "analysis": "四季的主要原因是地轴倾斜着绕太阳公转，使各地阳光的直射程度随季节变化。",
+            "question": "四季变化的主要原因是什么？",
+            "hasAnswer": true
+          },
+          {
+            "id": "s5_q4",
+            "type": "single",
+            "answer": [
+              "D"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "春季",
+                "value": "A"
+              },
+              {
+                "label": "夏季",
+                "value": "B"
+              },
+              {
+                "label": "秋季",
+                "value": "C"
+              },
+              {
+                "label": "冬季",
+                "value": "D"
+              }
+            ],
+            "analysis": "南北半球季节相反。6 月北半球是夏季，所以南半球的澳大利亚是冬季。",
+            "question": "6 月 1 日儿童节时，南半球的澳大利亚是什么季节？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6sci-solar-system",
+      "createdAt": 1797822540262,
+      "outlineId": "o5",
+      "updatedAt": 1797822540262
+    },
+    {
+      "id": "stage-6sci-solar-system-s6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：把太阳系装进四句话",
+      "actions": [
+        {
+          "id": "s6_sp1",
+          "text": "今天我们认识了八大行星，知道了自转带来昼夜、公转带来四季，更明白了地轴倾斜才是四季形成的关键。今晚抬头看看星空，和家人分享你的发现吧，下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-solar-system/audio/s6_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-solar-system/audio/s6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-solar-system-s6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "s6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：把太阳系装进四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">这四句话就是今天最重要的收获</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "s6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 八大行星顺序</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">水星、金星、地球、火星、木星、土星、天王星、海王星。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 自转</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">地球绕地轴转一周约 24 小时，产生昼夜交替。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 公转</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">地球绕太阳转一周约 365 天，产生四季更替。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 四季成因</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">地轴倾斜着绕太阳公转，各地得到的热量随季节变化。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "s6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后小任务：今晚找一找天空中最亮的星，和家人说说它可能是哪颗行星。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-solar-system",
+      "createdAt": 1797822540262,
+      "outlineId": "o6",
+      "updatedAt": 1797822540262
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797822540262,
+    "updatedAt": 1797822540262,
+    "requirement": "六年级科学：太阳系与四季是怎样形成的",
+    "generationComplete": true
+  }
+}

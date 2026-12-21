@@ -1,0 +1,1413 @@
+{
+  "stage": {
+    "id": "stage-6chn-reading",
+    "name": "阅读理解：三句话概括文章主要内容",
+    "agentIds": [
+      "gen-stage-6chn-reading-teacher",
+      "gen-stage-6chn-reading-s1",
+      "gen-stage-6chn-reading-s2"
+    ],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822995562,
+    "whiteboard": [
+      {
+        "id": "whiteboard_XVDdrtn0XX",
+        "elements": [],
+        "animations": [],
+        "background": {
+          "type": "solid",
+          "color": "#ffffff"
+        },
+        "viewportSize": 1000,
+        "viewportRatio": 0.5625
+      }
+    ],
+    "description": "六年级语文阅读理解方法课：概括的三个要求、记叙文六要素、概括公式与抓中心句，配 5 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6chn-reading-teacher",
+        "name": "周老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级语文的周老师，说话温柔，讲阅读方法时喜欢先给公式再带学生练一遍。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6chn-reading-s1",
+        "name": "小语",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，爱读书，但概括时总舍不得删细节，愿意跟着老师一步步改。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6chn-reading-s2",
+        "name": "小博",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，做题快但容易只写半句，喜欢抢着回答。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6chn-reading-c1",
+      "type": "slide",
+      "order": 1,
+      "title": "阅读理解：三句话概括文章主要内容",
+      "actions": [
+        {
+          "id": "c1_a1",
+          "type": "spotlight",
+          "elementId": "c1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c1_s1",
+          "text": "同学们好，我是周老师。很多同学做阅读题时，要么把全文抄一遍，要么只写半句话。今天教你一个方法，用三句话就能把文章的主要内容概括得又完整又简洁。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c1_s1.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-reading-c1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "c1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 语文</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">阅读理解：三句话概括文章主要内容</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">阅读方法 · 记叙文概括主要内容</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🎯 概括三要求</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">完整、简洁、通顺，不丢主干</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🧩 六要素法</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">时间、地点、人物、起因、经过、结果</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔑 抓中心句</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">分清主次，保留与中心最相关的内容</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 准备一篇学过的记叙文，跟着周老师一步步练。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始阅读闯关！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-reading",
+      "createdAt": 1797822797844,
+      "outlineId": "o1",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6chn-reading-c2",
+      "type": "slide",
+      "order": 2,
+      "title": "什么是概括主要内容",
+      "actions": [
+        {
+          "id": "c2_hl1",
+          "type": "spotlight",
+          "elementId": "c2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c2_sp1",
+          "text": "概括主要内容有三个要求：完整、简洁、通顺。主要人物和事件不能丢，描写和次要细节可以去掉。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c2_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c2_sp1.wav"
+        },
+        {
+          "id": "c2_hl2",
+          "type": "spotlight",
+          "elementId": "c2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c2_sp2",
+          "text": "最常见的错误有两个：一是把全文抄一遍，二是只写开头一句。记住，概括不是复述，也不是写读后感。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c2_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c2_sp2.wav"
+        },
+        {
+          "id": "c2_hl3",
+          "type": "spotlight",
+          "elementId": "c2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c2_sp3",
+          "text": "所以概括的公式就是：抓主干、去枝叶，再连成一句通顺的话。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c2_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-reading-c2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "c2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">方法一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">什么是概括主要内容</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">用最简短的话说清文章讲了什么，不是复述细节</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🎯 三个要求</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">完整：主要人物和主要事件不能丢。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">简洁：去掉描写和次要细节。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">通顺：连成一句通顺的话。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📌 常见误区</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">把每一段都抄一遍，太长。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">只写开头一句，不完整。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">加入自己的评价和想象，偏离原文。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">概括 = 抓主干 + 去枝叶 + 用自己的话连起来。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 概括主要内容是在“缩句”，不是写读后感，不需要写“我觉得”。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-reading",
+      "createdAt": 1797822797844,
+      "outlineId": "o2",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6chn-reading-c3",
+      "type": "slide",
+      "order": 3,
+      "title": "第一步：找齐记叙文六要素",
+      "actions": [
+        {
+          "id": "c3_hl1",
+          "type": "spotlight",
+          "elementId": "c3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c3_sp1",
+          "text": "记叙文有六要素：时间、地点、人物，还有事情的起因、经过和结果。先把它们找出来。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c3_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c3_sp1.wav"
+        },
+        {
+          "id": "c3_hl2",
+          "type": "spotlight",
+          "elementId": "c3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c3_sp2",
+          "text": "再把这六要素串成一句话。比如：星期天上午，小明在小区里发现一只受伤的小猫，他细心照顾它，最后小猫恢复了健康。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c3_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c3_sp2.wav"
+        },
+        {
+          "id": "c3_hl3",
+          "type": "spotlight",
+          "elementId": "c3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c3_sp3",
+          "text": "记住这个概括公式：谁，在什么情况下，做了什么，结果怎样。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c3_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-reading-c3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "c3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">方法二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">第一步：找齐记叙文六要素</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">时间、地点、人物、起因、经过、结果</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔍 六要素</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">时间：什么时候</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">地点：在哪里</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">人物：谁</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">起因、经过、结果：发生了什么</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">✍️ 串成一句话</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">模板：时间 + 地点 + 人物 + 起因，经过……结果……</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">例：星期天上午，小明在小区里发现一只受伤的小猫，他细心照顾它，最后小猫恢复了健康。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">概括公式：谁 + 在什么情况下 + 做了什么 + 结果怎样。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 六要素不一定全写，人物、起因、经过、结果最重要，时间地点可以简单带过。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-reading",
+      "createdAt": 1797822797844,
+      "outlineId": "o3",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6chn-reading-c4",
+      "type": "slide",
+      "order": 4,
+      "title": "第二步：抓中心句，分清主次",
+      "actions": [
+        {
+          "id": "c4_hl1",
+          "type": "spotlight",
+          "elementId": "c4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c4_sp1",
+          "text": "找中心句有三个位置：开头、结尾和过渡句。中心句往往直接点明作者想表达的道理。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c4_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c4_sp1.wav"
+        },
+        {
+          "id": "c4_hl2",
+          "type": "spotlight",
+          "elementId": "c4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c4_sp2",
+          "text": "然后分清主次。详写的内容和中心关系最密切，要保留；略写的背景和细节，可以删去。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c4_sp2.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c4_sp2.wav"
+        },
+        {
+          "id": "c4_hl3",
+          "type": "spotlight",
+          "elementId": "c4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "c4_sp3",
+          "text": "再读一遍概括公式：谁，在什么情况下，做了什么，结果怎样。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c4_sp3.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-reading-c4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "c4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">方法三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">第二步：抓中心句，分清主次</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">略写的内容一笔带过，详写的内容重点保留</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🔑 找中心句</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">开头总起句、结尾总结句常常是中心句。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">过渡句、反复出现的句子也值得注意。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">中心句往往点明作者想表达的道理或情感。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">⚖️ 分清主次</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">详写的部分：与中心关系最密切，要保留。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">略写的部分：背景、环境、次要人物，可删去。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">删掉后不影响意思的细节，就可以不写。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">概括公式：谁 + 在什么情况下 + 做了什么 + 结果怎样。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 练一练：读完一段话，先问自己“这段话主要写谁、写他做了什么、结果怎样”。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-reading",
+      "createdAt": 1797822797844,
+      "outlineId": "o4",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6chn-reading-c5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "c5_sp1",
+          "text": "接下来做 5 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c5_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "c5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "把每句话都写下来",
+                "value": "A"
+              },
+              {
+                "label": "完整、简洁、通顺",
+                "value": "B"
+              },
+              {
+                "label": "加入自己的想象",
+                "value": "C"
+              },
+              {
+                "label": "只写文章开头",
+                "value": "D"
+              }
+            ],
+            "analysis": "概括要求完整、简洁、通顺：主要人物和事件不能丢，细节要删去，句子要通顺。",
+            "question": "概括文章主要内容时，最重要的要求是什么？",
+            "hasAnswer": true
+          },
+          {
+            "id": "c5_q2",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "时间、地点、人物、起因、经过、结果",
+                "value": "A"
+              },
+              {
+                "label": "标题、作者、开头、结尾",
+                "value": "B"
+              },
+              {
+                "label": "人物、对话、动作、心理",
+                "value": "C"
+              },
+              {
+                "label": "起因、经过、结果",
+                "value": "D"
+              }
+            ],
+            "analysis": "记叙文六要素是时间、地点、人物、起因、经过、结果。",
+            "question": "记叙文的六要素是哪六项？",
+            "hasAnswer": true
+          },
+          {
+            "id": "c5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "李华喜欢去图书馆",
+                "value": "A"
+              },
+              {
+                "label": "周六下午李华在图书馆捡到钱包并交给老师，最终找到失主",
+                "value": "B"
+              },
+              {
+                "label": "老师在图书馆工作",
+                "value": "C"
+              },
+              {
+                "label": "李华丢了一个钱包",
+                "value": "D"
+              }
+            ],
+            "analysis": "B 保留了人物、时间、起因、经过和结果，完整又简洁；其他选项要么偏离重点，要么把情节说反了。",
+            "question": "“周六下午，李华在学校图书馆捡到一个钱包，她交给老师，最终找到了失主。”最恰当的概括是？",
+            "hasAnswer": true
+          },
+          {
+            "id": "c5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "次要的背景",
+                "value": "A"
+              },
+              {
+                "label": "与中心关系最密切的重点内容",
+                "value": "B"
+              },
+              {
+                "label": "与中心无关的细节",
+                "value": "C"
+              },
+              {
+                "label": "作者的自我介绍",
+                "value": "D"
+              }
+            ],
+            "analysis": "详写是为了突出中心，所以详写部分通常是与中心关系最密切的重点内容。",
+            "question": "文章详写的部分通常是？",
+            "hasAnswer": true
+          },
+          {
+            "id": "c5_q5",
+            "type": "single",
+            "answer": [
+              "C"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "那天天气很热。",
+                "value": "A"
+              },
+              {
+                "label": "他先穿好鞋，又系好鞋带。",
+                "value": "B"
+              },
+              {
+                "label": "这件事让我明白：坚持就一定能成功。",
+                "value": "C"
+              },
+              {
+                "label": "公园里有很多人。",
+                "value": "D"
+              }
+            ],
+            "analysis": "中心句往往点明道理或情感。C 句直接写出作者明白的道理，最可能是中心句。",
+            "question": "下面哪一句最可能是文章的中心句？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6chn-reading",
+      "createdAt": 1797822797844,
+      "outlineId": "o5",
+      "updatedAt": 1797822797844
+    },
+    {
+      "id": "stage-6chn-reading-c6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：概括主要内容四步走",
+      "actions": [
+        {
+          "id": "c6_sp1",
+          "text": "今天我们学会了概括文章主要内容的方法：先找六要素，再用公式串成一句话，最后抓中心句分清主次。课后找一篇学过的记叙文练一练吧，我们下节课见！",
+          "type": "speech",
+          "audioId": "/courses/stage-6chn-reading/audio/c6_sp1.wav",
+          "audioUrl": "/courses/stage-6chn-reading/audio/c6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6chn-reading-c6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "c6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：概括主要内容四步走</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">记住这四步，阅读概括题不再丢分</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "c6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 三个要求</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">完整、简洁、通顺，不丢主干、不抄细节。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 六要素</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">时间、地点、人物、起因、经过、结果。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 概括公式</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">谁 + 在什么情况下 + 做了什么 + 结果怎样。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 抓中心句</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">开头、结尾、过渡句常藏中心句，分清详写略写。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "c6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：选一篇学过的记叙文，用“谁 + 做了什么 + 结果”写一句概括。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6chn-reading",
+      "createdAt": 1797822797844,
+      "outlineId": "o6",
+      "updatedAt": 1797822797844
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797822797844,
+    "updatedAt": 1797822797844,
+    "requirement": "六年级语文：教我概括文章主要内容的方法，分步骤讲，最后出练习题。",
+    "generationComplete": true
+  }
+}

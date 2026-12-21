@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6sci-water-states",
+    "name": "水的三态变化：冰、水、水蒸气是同一家人",
+    "agentIds": [
+      "gen-stage-6sci-water-states-teacher",
+      "gen-stage-6sci-water-states-s1",
+      "gen-stage-6sci-water-states-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级科学：水的三态、熔化凝固、汽化液化、升华凝华与生活现象解释，配 5 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6sci-water-states-teacher",
+        "name": "陈老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级科学的陈老师，爱用烧开水、冰棍举例，讲变化时总让学生先看两端的物态。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6sci-water-states-s1",
+        "name": "小星",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，对生活现象很好奇，但容易把“白气”当成水蒸气。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6sci-water-states-s2",
+        "name": "阿宇",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，反应快，但常常把吸热和放热的过程记反。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6sci-water-states-v1",
+      "type": "slide",
+      "order": 1,
+      "title": "水的三态变化：冰、水、水蒸气是同一家人",
+      "actions": [
+        {
+          "id": "v1_a1",
+          "type": "spotlight",
+          "elementId": "v1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v1_s1",
+          "text": "同学们好，我是陈老师。冰块、自来水、烧开水冒出的白气，其实都是同一种物质——水。今天我们就来看看，水是怎样在固态、液态和气态之间变来变去的。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v1_s1.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-water-states-v1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "v1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 科学</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">水的三态变化：冰、水、水蒸气是同一家人</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">物质的变化 · 熔化、凝固、汽化、液化、升华、凝华</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🧊 认识三态</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">知道水有固态、液态、气态三种状态</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🌡️ 理解变化</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">分清洗热和放热的六种变化</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">💧 解释现象</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">会解释“白气”、露珠、冰花等现象</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 先想一想：烧开水时壶嘴上方冒出的“白气”是什么？</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，一起探索水的三态！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-water-states",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-water-states-v2",
+      "type": "slide",
+      "order": 2,
+      "title": "水的三态：固态、液态、气态",
+      "actions": [
+        {
+          "id": "v2_hl1",
+          "type": "spotlight",
+          "elementId": "v2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v2_sp1",
+          "text": "水有三种状态：固态的冰有固定形状和体积，液态的水有固定体积没有固定形状，气态的水蒸气既没有固定形状也没有固定体积，而且看不见。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v2_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v2_sp1.wav"
+        },
+        {
+          "id": "v2_hl2",
+          "type": "spotlight",
+          "elementId": "v2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v2_sp2",
+          "text": "三态之间可以相互转化：冰变水叫熔化，水变冰叫凝固；水变水蒸气叫汽化，水蒸气变水叫液化；冰直接变水蒸气叫升华，反过来叫凝华。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v2_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v2_sp2.wav"
+        },
+        {
+          "id": "v2_hl3",
+          "type": "spotlight",
+          "elementId": "v2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v2_sp3",
+          "text": "记住口诀：吸热的是熔化、汽化、升华；放热的是凝固、液化、凝华。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v2_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-water-states-v2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "v2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点一</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">水的三态：固态、液态、气态</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">冰、水、水蒸气是同一种物质的不同状态</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🧊 三种状态</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">固态：冰，有固定形状和体积。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">液态：水，有固定体积，没有固定形状。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">气态：水蒸气，没有固定形状和体积，看不见摸不着。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">温度变化是水在三态之间转化的主要原因。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🌡️ 六种变化</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">冰 → 水：熔化（吸热）；水 → 冰：凝固（放热）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">水 → 水蒸气：汽化（吸热）；水蒸气 → 水：液化（放热）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">冰 → 水蒸气：升华（吸热）；水蒸气 → 冰：凝华（放热）</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">变化口诀：吸热——熔化、汽化、升华；放热——凝固、液化、凝华。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 水蒸气是看不见的；我们看到的“白气”是水蒸气遇冷变成的小水滴。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-water-states",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-water-states-v3",
+      "type": "slide",
+      "order": 3,
+      "title": "蒸发和凝结：生活里的水循环",
+      "actions": [
+        {
+          "id": "v3_hl1",
+          "type": "spotlight",
+          "elementId": "v3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v3_sp1",
+          "text": "湿衣服晾干、地上的水变少，都是水蒸发成水蒸气跑到空气里去了。温度越高、空气流动越快、水的表面积越大，蒸发就越快。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v3_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v3_sp1.wav"
+        },
+        {
+          "id": "v3_hl2",
+          "type": "spotlight",
+          "elementId": "v3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v3_sp2",
+          "text": "烧开水时壶嘴上方冒出的白气，不是水蒸气，而是水蒸气遇冷变成的小水滴。冰棍冒白气、草叶上的露珠，也是水蒸气遇冷凝结成的。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v3_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v3_sp2.wav"
+        },
+        {
+          "id": "v3_hl3",
+          "type": "spotlight",
+          "elementId": "v3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v3_sp3",
+          "text": "请记住：白气不等于水蒸气，白气是水蒸气遇冷液化形成的小水滴。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v3_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-water-states-v3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "v3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点二</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">蒸发和凝结：生活里的水循环</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">蒸发在任何温度下都能发生，温度越高越快</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">☀️ 蒸发（汽化）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">湿衣服晾干、地上的水变少、拖完地很快干了，都是水蒸发成水蒸气。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">影响快慢的因素：温度高低、空气流动、水的表面积。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">💧 凝结（液化）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">烧开水时壶嘴上方冒出的“白气”，是水蒸气遇冷变成的小水滴。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">冬天窗户上的水雾、冰棍冒出的“白气”、早晨草叶上的露珠，都是水蒸气遇冷凝结。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">白气 ≠ 水蒸气：白气是水蒸气遇冷液化形成的小水滴。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 夏天从冰箱拿出的饮料瓶外壁会“出汗”，是空气中的水蒸气遇到冷瓶壁凝结成小水滴。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-water-states",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-water-states-v4",
+      "type": "slide",
+      "order": 4,
+      "title": "升华、凝华与生活中的现象",
+      "actions": [
+        {
+          "id": "v4_hl1",
+          "type": "spotlight",
+          "elementId": "v4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v4_sp1",
+          "text": "樟脑丸变小、冰冻的衣服直接变干，都是固态直接变成气态，叫升华，要吸热。冬天窗户玻璃内侧的冰花、树上的雾凇和霜，是水蒸气直接变成固态，叫凝华，要放热。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v4_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v4_sp1.wav"
+        },
+        {
+          "id": "v4_hl2",
+          "type": "spotlight",
+          "elementId": "v4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v4_sp2",
+          "text": "生活中还有：水烧开时温度保持在 100 摄氏度；冰棍让杯外壁出汗；干冰升华吸热，让周围水蒸气凝结成小水滴，形成舞台烟雾。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v4_sp2.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v4_sp2.wav"
+        },
+        {
+          "id": "v4_hl3",
+          "type": "spotlight",
+          "elementId": "v4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "v4_sp3",
+          "text": "判断变化时看两端：固态和液态之间是熔化和凝固，液态和气态之间是汽化和液化，固态和气态之间是升华和凝华。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v4_sp3.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-water-states-v4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "v4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">知识点三</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">升华、凝华与生活中的现象</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">物质直接从固态变成气态叫升华，反过来叫凝华</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">❄️ 升华与凝华</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">升华（固态→气态，吸热）：衣柜里的樟脑丸变小、冬天冰冻的衣服直接变干。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">凝华（气态→固态，放热）：冬天窗户玻璃内侧的冰花、树上的雾凇、霜。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🏠 生活中的例子</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">水烧开：沸腾，标准大气压下温度保持在 100℃。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">冰棍放进杯子：杯外壁“出汗”（液化）。</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">干冰制造舞台烟雾：干冰升华吸热，使周围水蒸气凝结。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">判断变化看两端：固液之间是熔化/凝固，液气之间是汽化/液化，固气之间是升华/凝华。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 易错：冬天窗户上的冰花在玻璃的内侧，因为室内温暖的水蒸气遇到冷玻璃直接凝华。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-water-states",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-water-states-v5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "v5_sp1",
+          "text": "接下来做 5 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v5_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "v5_q1",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "蒸发",
+                "value": "A"
+              },
+              {
+                "label": "凝结（液化）",
+                "value": "B"
+              },
+              {
+                "label": "熔化",
+                "value": "C"
+              },
+              {
+                "label": "升华",
+                "value": "D"
+              }
+            ],
+            "analysis": "气态变成液态叫液化，也叫凝结，这个过程要放热。",
+            "question": "水蒸气遇冷变成小水滴的过程叫什么？",
+            "hasAnswer": true
+          },
+          {
+            "id": "v5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "汽化",
+                "value": "A"
+              },
+              {
+                "label": "凝华",
+                "value": "B"
+              },
+              {
+                "label": "熔化",
+                "value": "C"
+              },
+              {
+                "label": "蒸发",
+                "value": "D"
+              }
+            ],
+            "analysis": "水蒸气直接变成固态的小冰晶，叫凝华，要放热。",
+            "question": "冬天窗户玻璃内侧出现的冰花，是水蒸气发生了什么变化？",
+            "hasAnswer": true
+          },
+          {
+            "id": "v5_q3",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "凝固",
+                "value": "A"
+              },
+              {
+                "label": "蒸发",
+                "value": "B"
+              },
+              {
+                "label": "凝华",
+                "value": "C"
+              },
+              {
+                "label": "熔化",
+                "value": "D"
+              }
+            ],
+            "analysis": "液态水变成水蒸气叫汽化，在表面进行的汽化叫蒸发，需要吸热。",
+            "question": "湿衣服在阳光下很快变干，水发生了哪种变化？",
+            "hasAnswer": true
+          },
+          {
+            "id": "v5_q4",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "水结冰",
+                "value": "A"
+              },
+              {
+                "label": "冰熔化",
+                "value": "B"
+              },
+              {
+                "label": "水蒸气凝结成水",
+                "value": "C"
+              },
+              {
+                "label": "水蒸气凝华成霜",
+                "value": "D"
+              }
+            ],
+            "analysis": "熔化、汽化、升华都要吸热；凝固、液化、凝华都要放热。",
+            "question": "下面哪一项是吸热过程？",
+            "hasAnswer": true
+          },
+          {
+            "id": "v5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "水蒸气",
+                "value": "A"
+              },
+              {
+                "label": "水蒸气遇冷凝结成的小水滴",
+                "value": "B"
+              },
+              {
+                "label": "空气",
+                "value": "C"
+              },
+              {
+                "label": "烟",
+                "value": "D"
+              }
+            ],
+            "analysis": "水蒸气看不见，壶嘴上方温度较低，水蒸气遇冷液化成小水滴，形成“白气”。",
+            "question": "烧开水时壶嘴上方看到的“白气”是什么？",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6sci-water-states",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6sci-water-states-v6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：水的三态变化四句话",
+      "actions": [
+        {
+          "id": "v6_sp1",
+          "text": "今天我们认识了水的三种状态和六种变化，还弄明白了“白气”其实是水蒸气遇冷变成的小水滴。课后请观察烧开水或从冰箱拿饮料的现象，把原因讲给家人听，下课！",
+          "type": "speech",
+          "audioId": "/courses/stage-6sci-water-states/audio/v6_sp1.wav",
+          "audioUrl": "/courses/stage-6sci-water-states/audio/v6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6sci-water-states-v6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "v6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：水的三态变化四句话</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">看清两端状态，就能判断变化名称</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "v6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 水的三态</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">固态冰、液态水、气态水蒸气，是同一种物质。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 吸热过程</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">熔化（冰→水）、汽化（水→水蒸气）、升华（冰→水蒸气）。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 放热过程</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">凝固（水→冰）、液化（水蒸气→水）、凝华（水蒸气→冰）。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 重要提醒</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">“白气”是水蒸气遇冷液化的小水滴，不是水蒸气。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "v6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：观察家里烧开水或从冰箱拿饮料时的现象，用今天学的知识解释给家人听。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6sci-water-states",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级科学：水的三态变化和蒸发、凝结、升华，用烧开水、冰棍冒白气和冬天窗户上的冰花举例，最后出判断题。",
+    "generationComplete": true
+  }
+}

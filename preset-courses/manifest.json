@@ -1,0 +1,92 @@
+[
+  {
+    "id": "stage-6math-fractions",
+    "name": "分数乘除法：切披萨也能学明白",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6math-circle",
+    "name": "圆的周长与面积：从自行车轮子说起",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6math-percent",
+    "name": "百分数：折扣、成数、税率、利率一次学明白",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6math-ratio",
+    "name": "比和比例：从调配果汁到地图比例尺",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6sci-solar-system",
+    "name": "太阳系与四季：地球为什么有春夏秋冬",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6sci-water-states",
+    "name": "水的三态变化：冰、水、水蒸气是同一家人",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6sci-circuits",
+    "name": "简单电路：点亮小灯泡的秘密",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6eng-tenses",
+    "name": "一般现在时 vs 一般过去时",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6eng-weekend",
+    "name": "My Weekend Plan：用 be going to 说周末计划",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6chn-reading",
+    "name": "阅读理解：三句话概括文章主要内容",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6chn-longmarch",
+    "name": "七律·长征：跟着诗句重走长征路",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6chn-writing",
+    "name": "习作：把一件事写具体",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6civic-netsafety",
+    "name": "网络信息安全：做聪明的数字小公民",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6civic-waste",
+    "name": "垃圾分类与环保：给垃圾找对家",
+    "subject": "",
+    "scenes": 6
+  },
+  {
+    "id": "stage-6it-scratch",
+    "name": "Scratch 编程入门：做一个“小猫接苹果”小游戏",
+    "subject": "",
+    "scenes": 6
+  }
+]

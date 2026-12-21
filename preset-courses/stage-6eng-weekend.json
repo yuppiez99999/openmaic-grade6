@@ -1,0 +1,1400 @@
+{
+  "stage": {
+    "id": "stage-6eng-weekend",
+    "name": "My Weekend Plan：用 be going to 说周末计划",
+    "agentIds": [
+      "gen-stage-6eng-weekend-teacher",
+      "gen-stage-6eng-weekend-s1",
+      "gen-stage-6eng-weekend-s2"
+    ],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "description": "六年级英语：be going to 句型、一般疑问句、周末活动短语与 My Weekend Plan 写作模板，配 5 道练习。",
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-stage-6eng-weekend-teacher",
+        "name": "林老师",
+        "role": "teacher",
+        "color": "#3B82F6",
+        "avatar": "/avatars/assist.png",
+        "persona": "教六年级英语的林老师，发音清楚，爱用周末活动举例，鼓励学生大胆开口说英语。",
+        "priority": 10,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "温暖亲切、语速适中、吐字清晰",
+          "delivery": "耐心鼓励、节奏舒缓",
+          "identity": "三十多岁的女老师"
+        }
+      },
+      {
+        "id": "gen-stage-6eng-weekend-s1",
+        "name": "朵朵",
+        "role": "student",
+        "color": "#F59E0B",
+        "avatar": "/avatars/curious.png",
+        "persona": "六年级女生，喜欢用英语说周末安排，但容易忘记 be 动词的变化。",
+        "priority": 5,
+        "voiceDesign": {
+          "gender": "female",
+          "texture": "轻软、略带好奇",
+          "delivery": "爱提问、有点腼腆",
+          "identity": "十二岁左右的六年级女生"
+        }
+      },
+      {
+        "id": "gen-stage-6eng-weekend-s2",
+        "name": "小航",
+        "role": "student",
+        "color": "#10B981",
+        "avatar": "/avatars/thinker.png",
+        "persona": "六年级男生，爱抢答，有时会在 going to 后面误加动词的第三人称单数。",
+        "priority": 4,
+        "voiceDesign": {
+          "gender": "male",
+          "texture": "清亮、干脆",
+          "delivery": "爽快、爱举手",
+          "identity": "十二岁左右的六年级男生"
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "stage-6eng-weekend-k1",
+      "type": "slide",
+      "order": 1,
+      "title": "My Weekend Plan：用 be going to 说周末计划",
+      "actions": [
+        {
+          "id": "k1_a1",
+          "type": "spotlight",
+          "elementId": "k1_title",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k1_s1",
+          "text": "Hello，同学们好，我是林老师。周末快到了，你有什么打算呢？今天我们就学习用 be going to 来谈论周末计划，学完你就能用英语写一段自己的周末安排。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k1_s1.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k1_s1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-weekend-k1",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "k1_badge",
+              "top": 40,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 151 0 Q 166 0 166 15 L 166 15 Q 166 30 151 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">六年级 · 英语</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 166,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                166,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k1_title",
+              "top": 84,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 60,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:36px;color:#1F2340;font-weight:bold;text-align:left\">My Weekend Plan：用 be going to 说周末计划</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k1_sub",
+              "top": 148,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">一般将来时 · 谈论计划与打算</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k1_goal0",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🔑 核心句型</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">掌握主语 + am/is/are + going to + 动词原形</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k1_goal1",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 362,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">🗣️ 常用短语</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">学会 10 个周末活动短语，开口就能用</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k1_goal2",
+              "top": 208,
+              "fill": "#FFFFFF",
+              "left": 664,
+              "path": "M 20 0 L 256 0 Q 276 0 276 20 L 276 106 Q 276 126 256 126 L 20 126 Q 0 126 0 106 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:16px;color:#6D28D9;font-weight:bold;text-align:left\">📝 写一段计划</p><p style=\"font-size:14px;color:#1F2340;text-align:left;line-height:1.65\">按四步写出自己的 My Weekend Plan</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 276,
+              "height": 126,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                276,
+                126
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k1_note",
+              "top": 352,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 44,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left\">📌 跟着林老师，用英语说说你的周末打算。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k1_bar",
+              "top": 418,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 50 Q 890 72 868 72 L 22 72 Q 0 72 0 50 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:21px;color:#FFFFFF;font-weight:bold;text-align:center\">准备好了吗？点击「下一步」，开始今天的英语课！</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 72,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                72
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-weekend",
+      "createdAt": 1797823087097,
+      "outlineId": "o1",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6eng-weekend-k2",
+      "type": "slide",
+      "order": 2,
+      "title": "be going to：表示打算、计划要做的事",
+      "actions": [
+        {
+          "id": "k2_hl1",
+          "type": "spotlight",
+          "elementId": "k2_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k2_sp1",
+          "text": "be going to 表示打算、计划要做的事。结构是主语加 am、is 或 are，再加 going to 和动词原形。比如 I am going to visit my grandparents.",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k2_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k2_sp1.wav"
+        },
+        {
+          "id": "k2_hl2",
+          "type": "spotlight",
+          "elementId": "k2_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k2_sp2",
+          "text": "变成一般疑问句，把 be 动词提到句首：Are you going to read books this weekend? 回答用 Yes, I am. 或者 No, I'm not.",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k2_sp2.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k2_sp2.wav"
+        },
+        {
+          "id": "k2_hl3",
+          "type": "spotlight",
+          "elementId": "k2_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k2_sp3",
+          "text": "记住口诀：be 动词看主语，I 用 am，he、she、it 用 is，you、we、they 用 are。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k2_sp3.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k2_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-weekend-k2",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "k2_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">核心句型</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k2_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">be going to：表示打算、计划要做的事</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k2_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">结构：主语 + am / is / are + going to + 动词原形</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k2_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">✅ 肯定句与否定句</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">I am going to visit my grandparents.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">He is going to play basketball.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">They are not going to watch TV tonight.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k2_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">❓ 一般疑问句与回答</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">Are you going to read books this weekend?</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">— Yes, I am. / No, I'm not.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">What are you going to do? — I'm going to draw pictures.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k2_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">口诀：be 动词看主语，I 用 am，he/she/it 用 is，you/we/they 用 are。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k2_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 be going to 后面一定跟动词原形，不要再加 -s 或 -ing。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-weekend",
+      "createdAt": 1797823087097,
+      "outlineId": "o2",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6eng-weekend-k3",
+      "type": "slide",
+      "order": 3,
+      "title": "10 个周末活动短语，开口就能用",
+      "actions": [
+        {
+          "id": "k3_hl1",
+          "type": "spotlight",
+          "elementId": "k3_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k3_sp1",
+          "text": "先记四个短语：visit grandparents 看望祖父母，see a film 看电影，read a book 读书，play sports 做运动。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k3_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k3_sp1.wav"
+        },
+        {
+          "id": "k3_hl2",
+          "type": "spotlight",
+          "elementId": "k3_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k3_sp2",
+          "text": "再记四个：go shopping 去购物，clean my room 打扫房间，do my homework 做作业，have a picnic 野餐。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k3_sp2.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k3_sp2.wav"
+        },
+        {
+          "id": "k3_hl3",
+          "type": "spotlight",
+          "elementId": "k3_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k3_sp3",
+          "text": "把它们套进句型：I'm going to see a film with my parents this Saturday.",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k3_sp3.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k3_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-weekend-k3",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "k3_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">常用短语</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k3_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">10 个周末活动短语，开口就能用</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k3_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">记住短语，句型直接套</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k3_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📚 常用短语（一）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">visit grandparents 看望祖父母</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">see a film 看电影</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">read a book 读书</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">play sports 做运动</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k3_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">🎒 常用短语（二）</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">go shopping 去购物</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">clean my room 打扫房间</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">do my homework 做作业</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">have a picnic 野餐</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k3_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">例句：I'm going to see a film with my parents this Saturday.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k3_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 提问三件套：What are you going to do? Where are you going? When are you going?</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-weekend",
+      "createdAt": 1797823087097,
+      "outlineId": "o3",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6eng-weekend-k4",
+      "type": "slide",
+      "order": 4,
+      "title": "写作模板：My Weekend Plan",
+      "actions": [
+        {
+          "id": "k4_hl1",
+          "type": "spotlight",
+          "elementId": "k4_c1",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k4_sp1",
+          "text": "看这篇范文：开头点题，说我将会有一个忙碌的周末；然后按周六上午、周六下午、周日的顺序，用 be going to 写清每件事。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k4_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k4_sp1.wav"
+        },
+        {
+          "id": "k4_hl2",
+          "type": "spotlight",
+          "elementId": "k4_c2",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k4_sp2",
+          "text": "写的时候注意时间介词：on Saturday，on Sunday；in the morning，in the afternoon。最后别忘了写一句自己的感受。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k4_sp2.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k4_sp2.wav"
+        },
+        {
+          "id": "k4_hl3",
+          "type": "spotlight",
+          "elementId": "k4_bar",
+          "dimOpacity": 0.35
+        },
+        {
+          "id": "k4_sp3",
+          "text": "记住模板句：I'm going to 加活动，再加时间和地点。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k4_sp3.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k4_sp3.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-weekend-k4",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "k4_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">写作模板</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k4_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">写作模板：My Weekend Plan</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k4_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">按“开头—周六—周日—感受”四步写</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k4_c1",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">📝 范文</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">My Weekend Plan</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">I'm going to have a busy weekend. On Saturday morning, I'm going to do my homework. In the afternoon, I'm going to visit my grandparents.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">On Sunday, I'm going to have a picnic with my friends in the park. I think I'm going to have a good time.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k4_c2",
+              "top": 178,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 148 Q 425 168 405 168 L 20 168 Q 0 168 0 148 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:19px;color:#6D28D9;font-weight:bold;text-align:left\">💡 写作提示</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">① 开头点题：I'm going to have a… weekend.</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">② 按时间顺序：On Saturday morning / In the afternoon / On Sunday</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">③ 每件事都用 be going to 写清楚</p><p style=\"font-size:15px;color:#1F2340;text-align:left;line-height:1.65\">④ 结尾表达感受：I think I'm going to…</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 168,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                168
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k4_bar",
+              "top": 362,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 18 0 L 872 0 Q 890 0 890 18 L 890 48 Q 890 66 872 66 L 18 66 Q 0 66 0 48 L 0 18 Q 0 0 18 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:18px;color:#FFFFFF;font-weight:bold;text-align:center\">模板句：I'm going to + 活动 + 时间 / 地点。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 66,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                66
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k4_tip",
+              "top": 442,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 70,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:16px;color:#4B4F6B;text-align:left;line-height:1.6\">💡 时间介词：on Saturday, on Sunday；in the morning / afternoon / evening。</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-weekend",
+      "createdAt": 1797823087097,
+      "outlineId": "o4",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6eng-weekend-k5",
+      "type": "quiz",
+      "order": 5,
+      "title": "小试身手：5 道题检验一下",
+      "actions": [
+        {
+          "id": "k5_sp1",
+          "text": "接下来做 5 道小题，先自己想一想，再选答案，答完会有解析。",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k5_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k5_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "k5_q1",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "am",
+                "value": "A"
+              },
+              {
+                "label": "is",
+                "value": "B"
+              },
+              {
+                "label": "are",
+                "value": "C"
+              },
+              {
+                "label": "be",
+                "value": "D"
+              }
+            ],
+            "analysis": "主语是 I，be 动词用 am：I am going to visit…",
+            "question": "I ___ going to visit my grandparents this weekend.",
+            "hasAnswer": true
+          },
+          {
+            "id": "k5_q2",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "am",
+                "value": "A"
+              },
+              {
+                "label": "is",
+                "value": "B"
+              },
+              {
+                "label": "are",
+                "value": "C"
+              },
+              {
+                "label": "be",
+                "value": "D"
+              }
+            ],
+            "analysis": "主语 She 是第三人称单数，be 动词用 is。",
+            "question": "She ___ going to play basketball after school.",
+            "hasAnswer": true
+          },
+          {
+            "id": "k5_q3",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "read a book",
+                "value": "A"
+              },
+              {
+                "label": "reads a book",
+                "value": "B"
+              },
+              {
+                "label": "reading a book",
+                "value": "C"
+              },
+              {
+                "label": "readed a book",
+                "value": "D"
+              }
+            ],
+            "analysis": "be going to 后面跟动词原形，所以用 read a book。",
+            "question": "— What are you going to do? — I'm going to ___.",
+            "hasAnswer": true
+          },
+          {
+            "id": "k5_q4",
+            "type": "single",
+            "answer": [
+              "A"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "I am",
+                "value": "A"
+              },
+              {
+                "label": "I do",
+                "value": "B"
+              },
+              {
+                "label": "I am not",
+                "value": "C"
+              },
+              {
+                "label": "I will",
+                "value": "D"
+              }
+            ],
+            "analysis": "Are you…? 的肯定回答是 Yes, I am.",
+            "question": "— Are you going to see a film tonight? — Yes, ___.",
+            "hasAnswer": true
+          },
+          {
+            "id": "k5_q5",
+            "type": "single",
+            "answer": [
+              "B"
+            ],
+            "points": 10,
+            "options": [
+              {
+                "label": "He going to play football.",
+                "value": "A"
+              },
+              {
+                "label": "They are going to have a picnic.",
+                "value": "B"
+              },
+              {
+                "label": "I am go to draw pictures.",
+                "value": "C"
+              },
+              {
+                "label": "She is going to reads books.",
+                "value": "D"
+              }
+            ],
+            "analysis": "A 缺少 is；C 应为 going to draw；D 应为 read；只有 B 正确。",
+            "question": "Which sentence is correct?",
+            "hasAnswer": true
+          }
+        ]
+      },
+      "stageId": "stage-6eng-weekend",
+      "createdAt": 1797823087097,
+      "outlineId": "o5",
+      "updatedAt": 1797823087097
+    },
+    {
+      "id": "stage-6eng-weekend-k6",
+      "type": "slide",
+      "order": 6,
+      "title": "本课小结：四句话学会周末计划",
+      "actions": [
+        {
+          "id": "k6_sp1",
+          "text": "今天我们学会了用 be going to 谈论周末计划，还记住了很多活动短语和写作模板。课后请用 be going to 写四句话，说说你的周末打算，读给家人听。See you next time!",
+          "type": "speech",
+          "audioId": "/courses/stage-6eng-weekend/audio/k6_sp1.wav",
+          "audioUrl": "/courses/stage-6eng-weekend/audio/k6_sp1.wav"
+        }
+      ],
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "canvas-stage-6eng-weekend-k6",
+          "theme": {
+            "fontName": "Microsoft YaHei",
+            "fontColor": "#1F2340",
+            "themeColors": [
+              "#6D28D9",
+              "#7C3AED",
+              "#10B981",
+              "#F59E7B",
+              "#1F2340"
+            ],
+            "backgroundColor": "#FBF8F2"
+          },
+          "elements": [
+            {
+              "id": "k6_badge",
+              "top": 36,
+              "fill": "#EDE9FE",
+              "left": 60,
+              "path": "M 15 0 L 105 0 Q 120 0 120 15 L 120 15 Q 120 30 105 30 L 15 30 Q 0 30 0 15 L 0 15 Q 0 0 15 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:14px;color:#6D28D9;font-weight:bold;text-align:center\">本课小结</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 120,
+              "height": 30,
+              "rotate": 0,
+              "viewBox": [
+                120,
+                30
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k6_title",
+              "top": 74,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 50,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:32px;color:#1F2340;font-weight:bold;text-align:left\">本课小结：四句话学会周末计划</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k6_lead",
+              "top": 126,
+              "left": 60,
+              "type": "text",
+              "width": 880,
+              "height": 32,
+              "rotate": 0,
+              "vAlign": "top",
+              "content": "<p style=\"font-size:18px;color:#6B6F86;text-align:left\">看时间，定句型；记短语，写计划</p>",
+              "lineHeight": 1.4,
+              "defaultColor": "#1F2340",
+              "defaultFontName": "Microsoft YaHei"
+            },
+            {
+              "id": "k6_item0",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">① 核心结构</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">主语 + am/is/are + going to + 动词原形。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k6_item1",
+              "top": 176,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">② 疑问与回答</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">Are you going to…? — Yes, I am. / No, I'm not.</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k6_item2",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 60,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">③ 常用短语</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">visit grandparents, see a film, have a picnic…</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k6_item3",
+              "top": 292,
+              "fill": "#FFFFFF",
+              "left": 505,
+              "path": "M 20 0 L 405 0 Q 425 0 425 20 L 425 84 Q 425 104 405 104 L 20 104 Q 0 104 0 84 L 0 20 Q 0 0 20 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:17px;color:#6D28D9;font-weight:bold;text-align:left\">④ 写作四步</p><p style=\"font-size:14.5px;color:#1F2340;text-align:left;line-height:1.6\">开头点题—按时间顺序—用 be going to—结尾写感受。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 425,
+              "height": 104,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                425,
+                104
+              ],
+              "fixedRatio": false
+            },
+            {
+              "id": "k6_bar",
+              "top": 420,
+              "fill": "#6D28D9",
+              "left": 60,
+              "path": "M 22 0 L 868 0 Q 890 0 890 22 L 890 48 Q 890 70 868 70 L 22 70 Q 0 70 0 48 L 0 22 Q 0 0 22 0 Z",
+              "text": {
+                "align": "middle",
+                "content": "<p style=\"font-size:20px;color:#FFFFFF;font-weight:bold;text-align:center\">课后任务：用 be going to 写 4 句话介绍你的周末计划，并读给家人听。</p>",
+                "lineHeight": 1.35,
+                "defaultColor": "#1F2340",
+                "defaultFontName": "Microsoft YaHei"
+              },
+              "type": "shape",
+              "width": 890,
+              "height": 70,
+              "rotate": 0,
+              "shadow": {
+                "h": 0,
+                "v": 6,
+                "blur": 18,
+                "color": "rgba(76,29,149,0.10)"
+              },
+              "viewBox": [
+                890,
+                70
+              ],
+              "fixedRatio": false
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#FBF8F2"
+          },
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625
+        }
+      },
+      "stageId": "stage-6eng-weekend",
+      "createdAt": 1797823087097,
+      "outlineId": "o6",
+      "updatedAt": 1797823087097
+    }
+  ],
+  "dslVersion": "0.3.0",
+  "outline": {
+    "outlines": [],
+    "createdAt": 1797823087097,
+    "updatedAt": 1797823087097,
+    "requirement": "六年级英语：用 be going to 句型写一段“我的周末计划”，教常用短语并带练习。",
+    "generationComplete": true
+  }
+}
