@@ -15,7 +15,7 @@
     "start:resources": "tsx src/resource-main.ts"
   },
   "dependencies": {
-    "@hono/node-server": "^1.13.7",
+    "@hono/node-server": "^2.1.6",
     "@hyperframes/producer": "^0.7.107",
     "@openmaic/dsl": "0.11.3",
     "@openmaic/renderer": "0.1.14",
@@ -23,13 +23,13 @@
     "es-module-lexer": "^2.0.0",
     "esbuild": "0.28.1",
     "fflate": "^0.8.2",
-    "hono": "^4.6.14",
+    "hono": "^4.13.27",
     "hyperframes-resource-producer": "npm:@hyperframes/producer@0.8.37",
     "motion": "^12.27.5",
     "parse5": "^8.0.1",
-    "postcss": "^8.5.15",
+    "postcss": "^8.5.35",
     "postcss-value-parser": "^4.2.0",
-    "puppeteer-core": "^25.6.0",
+    "puppeteer-core": "^25.19.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "shiki": "^3.21.0",
@@ -41,7 +41,7 @@
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "typescript": "^5.7.2",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   },
   "overrides": {
     "esbuild": "0.28.1"
