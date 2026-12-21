@@ -171,6 +171,7 @@ node scripts/import-preset-courses.mjs
    - 必须通过 **https 链接**或 **http://localhost** 访问，普通 http 局域网地址会被浏览器禁用麦克风。
    - 若曾点击过“拒绝”，请在浏览器地址栏左侧的站点设置中把麦克风改回“允许”，然后刷新页面。
    - Chrome / Edge / Firefox 使用 `audio/webm` 录音；Safari（含 iPhone / iPad）自动切换为 `audio/mp4`，录音后统一转为 16-bit PCM WAV 上传给 DeepSeek ASR。
+   - 语音识别与 AI 生成共用 DeepSeek 账户余额：余额不足时会提示“DeepSeek 账户余额不足，请充值后重试”，充值后即可恢复。
 
 ---
 

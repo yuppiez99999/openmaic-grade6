@@ -91,11 +91,16 @@ export async function POST(req: NextRequest) {
     if (blocked) {
       return apiError('INVALID_URL', 403, blocked.message);
     }
-    return apiError(
-      'TRANSCRIPTION_FAILED',
-      500,
-      'Transcription failed',
-      error instanceof Error ? error.message : 'Unknown error',
-    );
+    const rawMessage = error instanceof Error ? error.message : 'Unknown error';
+    // 余额不足时给出明确中文提示，避免只显示笼统的 Transcription failed
+    if (/Insufficient Balance|insufficient_balance/i.test(rawMessage)) {
+      return apiError(
+        'TRANSCRIPTION_FAILED',
+        402,
+        '语音识别失败：DeepSeek 账户余额不足，请充值后重试',
+        rawMessage,
+      );
+    }
+    return apiError('TRANSCRIPTION_FAILED', 500, '语音识别失败，请稍后重试', rawMessage);
   }
 }
