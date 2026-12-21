@@ -353,6 +353,9 @@ async function chat(req: NextRequest, principal: OwnerPrincipal): Promise<Respon
         log.error('Pi chat stream error:', error);
         try {
           const failure = providerActionRequired(error);
+          const rawMessage = error instanceof Error ? error.message : String(error);
+          // DeepSeek 余额不足时给出明确中文提示，避免孩子只看到“老师没有回应”
+          const insufficientBalance = /Insufficient Balance|insufficient_balance/i.test(rawMessage);
           await send({
             type: 'error',
             data: failure
@@ -362,7 +365,12 @@ async function chat(req: NextRequest, principal: OwnerPrincipal): Promise<Respon
                   messageKey: failure.messageKey,
                   message: failure.message,
                 }
-              : { message: error instanceof Error ? error.message : String(error) },
+              : insufficientBalance
+                ? {
+                    errorCode: 'PROVIDER_ACTION_REQUIRED',
+                    message: 'AI 老师暂时无法回答：DeepSeek 账户余额不足，请充值后重试',
+                  }
+                : { message: rawMessage },
           });
           await writer.close();
         } catch {

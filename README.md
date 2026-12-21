@@ -194,7 +194,7 @@ node scripts/import-preset-courses.mjs
 4. 注意事项：
    - 必须通过 **https 链接**或 **http://localhost** 访问，普通 http 局域网地址会被浏览器禁用麦克风。
    - 若曾点击过“拒绝”，请在浏览器地址栏左侧的站点设置中把麦克风改回“允许”，然后刷新页面。
-   - Chrome / Edge / Firefox 使用 `audio/webm` 录音；Safari（含 iPhone / iPad）自动切换为 `audio/mp4`，录音后统一转为 16-bit PCM WAV 上传给 DeepSeek ASR。
+   - Chrome / Edge / Firefox 使用 `audio/webm` 录音；Safari（含 iPhone / iPad）自动切换为 `audio/mp4`，录音后统一转为 16-bit PCM WAV 上传给本机离线 ASR 服务。
    - 语音识别走本地离线模型，**不消耗 DeepSeek 余额**；如果提示“语音识别失败，请稍后重试”，请确认本地 ASR 服务（`asr/asr_server.py`，端口 9000）已启动。
    - 语音识别内容仅在本机处理，不会上传到第三方服务。
 
@@ -263,6 +263,9 @@ DeepSeek 账户余额不足，充值后重试即可；预置课程不消耗余�
 
 **6. 语音提问一直转圈或提示“语音识别失败，请稍后重试”？**
 确认本地 ASR 服务已启动：浏览器访问 <http://127.0.0.1:9000/health> 应返回 `{"status":"ok"}`；未启动时进入 `asr/` 目录运行 `asr_server.py` 即可。
+
+**7. 课堂里向 AI 老师提问没有回应 / 提示“DeepSeek 账户余额不足”？**
+课堂里 AI 老师的回答、AI 实时生成课程、讲课语音都调用 DeepSeek 接口。当 DeepSeek 账户余额 ≤ 0 时接口返回 `402 Insufficient Balance`，页面会提示“AI 老师暂时无法回答：DeepSeek 账户余额不足，请充值后重试”。到 <https://platform.deepseek.com> 充值后刷新页面即可恢复；麦克风语音转文字走本地离线识别，不受影响。
 
 ---
 
