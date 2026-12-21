@@ -12,7 +12,7 @@
 
 - **15 门预置六年级课程**：覆盖语数英科道法信综，每门 6 页，包含学习目标、知识点讲解（老师讲解词、口诀、易错提醒）、选择题测验（带答案解析）和课后任务。
 - **讲课语音**：每页讲解均配有 DeepSeek TTS 生成的普通话语音（音色 `stella`），进入课堂点击播放即可自动朗读，配合高亮与字幕。
-- **语音提问**：支持首页与课堂内用麦克风说话提问，浏览器录音 → 转 WAV → DeepSeek ASR 转文字 → AI 老师回答。
+- **语音提问（离线识别）**：支持首页与课堂内用麦克风说话提问。浏览器录音后交给**本机 faster-whisper 离线语音识别服务**转文字，不依赖 DeepSeek 余额，也不上传到第三方语音服务。
 - **AI 实时生成课程**：输入任意主题（如“圆的周长与面积”），DeepSeek 自动完成大纲、内容、测验与配音。
 - **六年级界面适配**：中文示例主题、首页示例快捷按钮、输入框提示均改为六年级常见课题。
 - **本地数据持久化**：使用 PostgreSQL 保存课程、会话与生成任务，重启不丢失。
@@ -56,6 +56,8 @@
 3. **语音输入（麦克风）修复**
    - `lib/hooks/use-audio-recorder.ts`：录音格式按浏览器能力自动选择（Chrome/Edge 用 `audio/webm`，Safari/iPhone 用 `audio/mp4`），修复 Safari 上因写死 `audio/webm` 导致麦克风无法使用的问题；对权限拒绝、未检测到麦克风、设备被占用、非 HTTPS 页面等错误给出明确中文提示。
    - `components/roundtable/index.tsx`：为课堂右下角麦克风按钮补充无障碍标签与悬停提示。
+   - `app/api/transcription/route.ts`：语音识别余额不足时返回明确的中文提示。
+   - 新增本地离线语音识别服务 `asr/asr_server.py`（faster-whisper，OpenAI Whisper 兼容接口），并在 `openmaic.yml` 中把 ASR 槽位切换到本地服务，使麦克风提问完全免费、离线可用。
 4. **脱敏配置示例**
    - `configs/openmaic.grade6.example.yml`：DeepSeek 全能力配置模板（对话、TTS、ASR、OCR、联网搜索），Key 通过环境变量注入，不包含任何真实密钥。
 
@@ -68,7 +70,8 @@
 - **Node.js ≥ 22.19.0**（上游要求）
 - **pnpm 10**（`packageManager: pnpm@10.28.0`）
 - **PostgreSQL**（本机安装或使用 `docker compose -f docker-compose.db.yml up -d`）
-- 一个可用的 **DeepSeek API Key**（[platform.deepseek.com](https://platform.deepseek.com)）
+- **Python 3.10+**（用于本地离线语音识别，仅语音提问需要；不装则语音输入不可用，但文字聊天与预置课程不受影响）
+- 一个可用的 **DeepSeek API Key**（[platform.deepseek.com](https://platform.deepseek.com)），用于 AI 对话、生成课程与讲课语音
 
 ### 1. 克隆与安装依赖
 
@@ -122,10 +125,15 @@ providers:
   deepseek-ocr:
     preset: deepseek-ocr
     apiKey: ${DEEPSEEK_API_KEY}
+  local-asr:
+    preset: openai-whisper
+    baseUrl: http://127.0.0.1:9000/v1
+    apiKey: local-asr
+    models: [whisper-small]
 slots:
   llm: deepseek:deepseek-flash
   tts: deepseek-tts
-  asr: deepseek-asr
+  asr: local-asr:whisper-small   # 本地 faster-whisper 离线识别
   document: deepseek-ocr
   webSearch: deepseek
   webFetch: deepseek
@@ -135,7 +143,23 @@ lock: all
 allowUserKeys: false
 ```
 
-### 4. 初始化数据库并构建
+### 4. 安装并启动本地语音识别（可选，语音提问需要）
+
+```bash
+cd asr
+python -m venv venv
+# Windows: venv\Scripts\python.exe -m pip install -r requirements.txt
+# macOS/Linux: venv/bin/python -m pip install -r requirements.txt
+venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# 启动本地 ASR 服务（127.0.0.1:9000），首次运行会自动下载 whisper-small 模型（约 460 MB）
+venv\Scripts\python.exe asr_server.py
+```
+
+> 国内网络下载模型较慢时，脚本已默认使用 `HF_ENDPOINT=https://hf-mirror.com` 镜像；模型缓存在 `asr/models/`。
+> 该服务只监听本机 `127.0.0.1:9000`，语音识别不消耗 DeepSeek 余额。
+
+### 5. 初始化数据库并构建
 
 ```bash
 # 启动数据库（按你的安装方式）
@@ -150,7 +174,7 @@ pnpm start
 
 > 如果首次访问自动创建数据表，请按上游文档配置好 `DATABASE_URL`；本项目所有课程均存储在 PostgreSQL 中。
 
-### 5. 导入 15 门预置课程
+### 6. 导入 15 门预置课程
 
 服务启动后，另开一个终端执行：
 
@@ -166,12 +190,13 @@ node scripts/import-preset-courses.mjs
 
 1. 进入任意课程后，点击课堂右下角用户头像上方的**麦克风按钮**（或首页输入框旁的「语音输入」按钮）。
 2. 首次使用浏览器会请求麦克风权限，请选择**允许**。
-3. 对着麦克风说话，再次点击按钮结束录音，稍等片刻识别结果会自动填入或发送。
+3. 对着麦克风说话，再次点击按钮结束录音，录音会上传给本机 `127.0.0.1:9000` 的 faster-whisper 服务识别（通常 2–10 秒），识别结果会自动填入或发送。
 4. 注意事项：
    - 必须通过 **https 链接**或 **http://localhost** 访问，普通 http 局域网地址会被浏览器禁用麦克风。
    - 若曾点击过“拒绝”，请在浏览器地址栏左侧的站点设置中把麦克风改回“允许”，然后刷新页面。
    - Chrome / Edge / Firefox 使用 `audio/webm` 录音；Safari（含 iPhone / iPad）自动切换为 `audio/mp4`，录音后统一转为 16-bit PCM WAV 上传给 DeepSeek ASR。
-   - 语音识别与 AI 生成共用 DeepSeek 账户余额：余额不足时会提示“DeepSeek 账户余额不足，请充值后重试”，充值后即可恢复。
+   - 语音识别走本地离线模型，**不消耗 DeepSeek 余额**；如果提示“语音识别失败，请稍后重试”，请确认本地 ASR 服务（`asr/asr_server.py`，端口 9000）已启动。
+   - 语音识别内容仅在本机处理，不会上传到第三方服务。
 
 ---
 
@@ -204,6 +229,9 @@ cloudflared tunnel --url http://127.0.0.1:3000
 │   └── courses/                  # 180 段预置课程讲课语音（WAV）
 ├── scripts/
 │   └── import-preset-courses.mjs # 预置课程导入脚本
+├── asr/
+│   ├── asr_server.py             # 本地离线语音识别服务（faster-whisper）
+│   └── requirements.txt          # ASR 依赖
 ├── configs/
 │   └── openmaic.grade6.example.yml  # 脱敏模型配置模板
 ├── docs/
@@ -232,6 +260,9 @@ DeepSeek 账户余额不足，充值后重试即可；预置课程不消耗余�
 
 **5. 讲课没有声音？**
 检查页面右下角是否已点击播放、浏览器标签是否静音，以及系统音量；预置语音文件位于 `public/courses/`，请确认文件完整。
+
+**6. 语音提问一直转圈或提示“语音识别失败，请稍后重试”？**
+确认本地 ASR 服务已启动：浏览器访问 <http://127.0.0.1:9000/health> 应返回 `{"status":"ok"}`；未启动时进入 `asr/` 目录运行 `asr_server.py` 即可。
 
 ---
 

@@ -20,13 +20,20 @@ providers:
     preset: deepseek-ocr
     apiKey: ${DEEPSEEK_API_KEY}
 
+  # 本地离线语音识别（faster-whisper，OpenAI 兼容接口，不消耗 DeepSeek 余额）
+  local-asr:
+    preset: openai-whisper
+    baseUrl: http://127.0.0.1:9000/v1
+    apiKey: local-asr
+    models: [whisper-small]
+
 slots:
   # 默认对话模型：DeepSeek Flash（速度快、支持工具调用与视觉，适合课堂生成）
   llm: deepseek:deepseek-flash
   # 语音合成：AI 老师朗读
   tts: deepseek-tts
-  # 语音识别：语音提问 / 口语练习
-  asr: deepseek-asr
+  # 语音识别：使用本机 faster-whisper 离线识别（需先启动本地语音识别服务）
+  asr: local-asr:whisper-small
   # 文档解析：上传课本 PDF / 图片
   document: deepseek-ocr
   # 联网搜索与网页读取：生成前查资料
